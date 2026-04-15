@@ -1,0 +1,602 @@
+Raw Text: 
+--- PAGE 1 ---
+CHAS E m December 30, 2023 through January 31, 2024
+
+JPMorgan Chase Bank, N.A.
+P O Box 182051 Account Number  778901000056341009
+
+Columbus, OH 43218 - 2051
+
+CUSTOMER SERVICE INFORMATION
+
+Web site Chase.com
+Service Center. 1-800-242-7338
+00131149 DRE 708 142 03224 NNNNNNNNNNN T 1 000000000 61 0000 Para Espanol. 1-888-622-4273
+International Calls 1-713-262-1679
+
+William Jhonson
+
+21, Harrison Street, Kolkata
+West Bengal, India
+700045
+
+We accept operator relay calls
+
+CHECKING SUMMARY  OLTA Account
+
+INSTANCES AMOUNT
+Beginning Balance $104,310.18
+Deposits and Additions 4 268,169.00
+Checks Pald 16 -102,262.85
+Other Withdrawals 1 -597.40
+Ending Balance 21 $269,618.88
+Interest Paid This Period $597.40
+
+Interest Paid Year-to-Date $597.40
+Interest paid in 2023 for account EEG v2 $5,633.66.
+
+DEPOSITS AND ADDITIONS
+
+DATE DESCRIPTION AMOUNT
+01/17 Remote Online Deposit 3 $190,000.00
+01/23 Remote Online Deposit 3 74,571.60
+01/31 Clio Payments Clio Payme St-H504J1D8E4P7 CCD ID 1800948598 3,000.00
+01/31 Interest Payment 597.40
+Total Deposits and Additions $268,169.00
+
+DATE
+
+CHECK NO. DESCRIPTION PAID AMOUNT
+1646 A 01/16 $9,200.00
+1847 A 01/17 7,500.00
+1648 A 01/17 7,500.00
+1849 A 01/16 10,000.00
+1851 A 01/18 7,000.00
+1862 A 01/25 7,457.04
+1863 A 01/26 6,614.04
+1654 A 01/26 6,614.04
+1855 A 01/29 6,614.04
+16858 A 01/29 4,571.00
+
+01/29 4,571.00
+
+Page 10f 2
+
+--- PAGE 2 ---
+CHASES
+
+December 30, 2023 through January 31, 2024
+Account Number  778901000056341009
+
+CRECKSPAD woes
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+1660 A 01/29 5,814.00
+1662 A 01/29 5,814.00
+1663 A 01/29 5,814.00
+1664 A 01/29 4,971.38
+1665 A 01/29 2,208.33
+Total Checks Paid $102,262.85
+
+If you see a description in the Checks Paid section, it means that we received only electronic information about the check,
+not the original or an image of the check. As a result, ware not able to return the check to you or show you an Image.
+
+All of your recent checks may not be on this statement, either because they havent cleared yet or they were listed on
+one of your previous statements.
+
+A An image of this check may be available for you to view on Chase.com.
+
+OTHER WITHDRAWALS
+
+DATE DESCRIPTION AMOUNT
+01/31 Trust Interest Transfer $587.40
+Total Other Withdrawals $567.40
+DAILY ENDING BALANCE
+DATE AMOUNT
+01/16 $85,110.13
+01/17 260,110.13
+01/18 253,110.13
+01/23 327,681.73
+01/25 320,224.69
+01/26 306,986.61
+01/29 266,618.88
+01/31 269,618.88
+
+IN CASE OF ERRORS OR QUESTIONS ABOUT YOUR ELECTRONIC FUNDS TRANSFERS
+
+Call us at 1-866-564-2262 or write us at the address on the front of this statement immediately if you think your statement or receipt is incorrect or if
+you need more information about a transfer listed on the statement or receipt.
+
+For personal accounts only We must hear from you no later than 60 days after we sent you the FIRST statement on which the problem or error
+appeared. Be prepared to give us the following information
+
+e Your name and account number
+e  Adescription of the error or the transaction you are unsure about, and why you think it is an error or want more information and
+e The amount of the suspected error.
+
+We will investigate your complaint and will correct any error promptly. If we take more than 10 business days or 20 business for new
+accounts to do this, we will credit your account for the amount you think is in error so that you will have use of the money during the time it takes
+us to complete our investigation.
+
+For business accounts, see your deposit account agreement or other applicable agreements that govern your account for details.
+
+IN CASE OF ERRORS OR QUESTIONS ABOUT NON-ELECTRONIC FUNDS TRANSFERS Contact us immediately if your statement is
+incorrect or if you need more information about any non-electronic funds transfers on this statement. For more details, see your deposit account
+agreement or other applicable agreements that govern your account.
+
+JPMorgan Chase Bank, N.A. Member FDIC
+
+Page 2 of 2
+
+
+Unique transactions: [
+  {
+    "date": "2024-01-16",
+    "checkNumber": "1646",
+    "description": "Check payment",
+    "debit": 9200,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-16",
+    "checkNumber": "1849",
+    "description": "Check payment",
+    "debit": 10000,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-16",
+    "description": "10,000.00 1851 A 01/18",
+    "debit": 0,
+    "credit": 7000,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-17",
+    "checkNumber": "1847",
+    "description": "Check payment",
+    "debit": 7500,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-17",
+    "checkNumber": "1648",
+    "description": "Check payment",
+    "debit": 7500,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-17",
+    "description": "Remote Online Deposit 3",
+    "debit": 0,
+    "credit": 190000,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-17",
+    "description": "7,500.00 1648 A 01/17",
+    "debit": 0,
+    "credit": 7500,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-18",
+    "checkNumber": "1851",
+    "description": "Check payment",
+    "debit": 7000,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-23",
+    "description": "Remote Online Deposit 3",
+    "debit": 0,
+    "credit": 74571.6,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-25",
+    "checkNumber": "1862",
+    "description": "Check payment",
+    "debit": 7457.04,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-25",
+    "description": "7,457.04 1863 A 01/26",
+    "debit": 0,
+    "credit": 6614.04,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-26",
+    "checkNumber": "1863",
+    "description": "Check payment",
+    "debit": 6614.04,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-26",
+    "checkNumber": "1654",
+    "description": "Check payment",
+    "debit": 6614.04,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-26",
+    "description": "6,614.04 1855 A 01/29",
+    "debit": 0,
+    "credit": 6614.04,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-29",
+    "checkNumber": "1855",
+    "description": "Check payment",
+    "debit": 6614.04,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-29",
+    "checkNumber": "16858",
+    "description": "Check payment",
+    "debit": 4571,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-29",
+    "checkNumber": "1660",
+    "description": "Check payment",
+    "debit": 5814,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-29",
+    "checkNumber": "1662",
+    "description": "Check payment",
+    "debit": 5814,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-29",
+    "checkNumber": "1663",
+    "description": "Check payment",
+    "debit": 5814,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-29",
+    "checkNumber": "1664",
+    "description": "Check payment",
+    "debit": 4971.38,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-29",
+    "checkNumber": "1665",
+    "description": "Check payment",
+    "debit": 2208.33,
+    "credit": 0,
+    "balance": 0,
+    "type": "debit"
+  },
+  {
+    "date": "2024-01-29",
+    "description": "4,571.00 01/29",
+    "debit": 0,
+    "credit": 4571,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-29",
+    "description": "5,814.00 1662 A 01/29",
+    "debit": 0,
+    "credit": 5814,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-29",
+    "description": "5,814.00 1664 A 01/29",
+    "debit": 0,
+    "credit": 4971.38,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-31",
+    "description": "Clio Payments Clio Payme St-H504J1D8E4P7 CCD ID 1800948598",
+    "debit": 0,
+    "credit": 3000,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-31",
+    "description": "Interest Payment",
+    "debit": 0,
+    "credit": 597.4,
+    "balance": 0,
+    "type": "credit"
+  },
+  {
+    "date": "2024-01-31",
+    "description": "Trust Interest Transfer",
+    "debit": 0,
+    "credit": 587.4,
+    "balance": 0,
+    "type": "credit"
+  }
+]
+
+Final Parsed result: {
+  "bankName": "JPMorgan Chase Bank",
+  "beginningBalance": 104310.18,
+  "endingBalance": 269618.88,
+  "interestPaid": 597.4,
+  "dailyBalances": [
+    {
+      "date": "2024-01-17",
+      "amount": 85110.13
+    },
+    {
+      "date": "2024-01-18",
+      "amount": 260110.13
+    },
+    {
+      "date": "2024-01-19",
+      "amount": 253110.13
+    },
+    {
+      "date": "2024-01-24",
+      "amount": 327681.73
+    },
+    {
+      "date": "2024-01-26",
+      "amount": 320224.69
+    },
+    {
+      "date": "2024-01-27",
+      "amount": 306986.61
+    },
+    {
+      "date": "2024-01-30",
+      "amount": 266618.88
+    },
+    {
+      "date": "2024-02-01",
+      "amount": 269618.88
+    }
+  ],
+  "ownerData": {
+    "accountNumber": "778901000056341009",
+    "accountName": "William Jhonson",
+    "statementPeriod": {
+      "from": "2023-12-29",
+      "to": "2024-01-30",
+      "months": 2
+    }
+  },
+  "transaction_count": 21,
+  "transactions": [
+    {
+      "date": "2024-01-16",
+      "checkNumber": "1646",
+      "description": "Check payment",
+      "debit": 9200,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-16",
+      "checkNumber": "1849",
+      "description": "Check payment",
+      "debit": 10000,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-17",
+      "checkNumber": "1847",
+      "description": "Check payment",
+      "debit": 7500,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-17",
+      "checkNumber": "1648",
+      "description": "Check payment",
+      "debit": 7500,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-17",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 190000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-18",
+      "checkNumber": "1851",
+      "description": "Check payment",
+      "debit": 7000,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-23",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 74571.6,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-25",
+      "checkNumber": "1862",
+      "description": "Check payment",
+      "debit": 7457.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-26",
+      "checkNumber": "1863",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-26",
+      "checkNumber": "1654",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-29",
+      "checkNumber": "1855",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-29",
+      "checkNumber": "16858",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-29",
+      "checkNumber": "1660",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-29",
+      "checkNumber": "1662",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-29",
+      "checkNumber": "1663",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-29",
+      "checkNumber": "1664",
+      "description": "Check payment",
+      "debit": 4971.38,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-29",
+      "checkNumber": "1665",
+      "description": "Check payment",
+      "debit": 2208.33,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-29",
+      "description": "4,571.00 01/29",
+      "debit": 0,
+      "credit": 4571,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-31",
+      "description": "Clio Payments Clio Payme St-H504J1D8E4P7 CCD ID 1800948598",
+      "debit": 0,
+      "credit": 3000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-31",
+      "description": "Interest Payment",
+      "debit": 0,
+      "credit": 597.4,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-31",
+      "description": "Trust Interest Transfer",
+      "debit": 0,
+      "credit": 587.4,
+      "balance": 0,
+      "type": "credit"
+    }
+  ],
+  "checksCleared": []
+}
+

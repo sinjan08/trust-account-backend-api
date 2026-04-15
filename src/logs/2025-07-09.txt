@@ -1,0 +1,1405 @@
+[2025-07-09 05:20:25.361] Incoming Webhook at 2025-07-09T05:20:25.360Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"3770","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=0afeec4c0ff1dbfe089ad933ec8d8adbdcfea3d01d3020be331d2cac3c874b5e,v0=d7a5cf3402b0aa33b6eb507f2337f446b73d03f3ec86ea123dd9cf409b4a1ce5","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_3RiqQcGaTdPW19fu0nQe5W8t",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038423,
+  "data": {
+    "object": {
+      "id": "ch_3RiqQcGaTdPW19fu0tJzat2F",
+      "object": "charge",
+      "amount": 10000,
+      "amount_captured": 10000,
+      "amount_refunded": 0,
+      "application": null,
+      "application_fee": null,
+      "application_fee_amount": null,
+      "balance_transaction": "txn_3RiqQcGaTdPW19fu0itsu0Gr",
+      "billing_details": {
+        "address": {
+          "city": null,
+          "country": "IN",
+          "line1": null,
+          "line2": null,
+          "postal_code": null,
+          "state": null
+        },
+        "email": "devuser.sinjan@yopmail.com",
+        "name": "Jhon Doe",
+        "phone": null,
+        "tax_id": null
+      },
+      "calculated_statement_descriptor": "Stripe",
+      "captured": true,
+      "created": 1752038423,
+      "currency": "usd",
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "description": "Subscription creation",
+      "destination": null,
+      "dispute": null,
+      "disputed": false,
+      "failure_balance_transaction": null,
+      "failure_code": null,
+      "failure_message": null,
+      "fraud_details": {},
+      "livemode": false,
+      "metadata": {},
+      "on_behalf_of": null,
+      "order": null,
+      "outcome": {
+        "advice_code": null,
+        "network_advice_code": null,
+        "network_decline_code": null,
+        "network_status": "approved_by_network",
+        "reason": null,
+        "risk_level": "normal",
+        "risk_score": 36,
+        "seller_message": "Payment complete.",
+        "type": "authorized"
+      },
+      "paid": true,
+      "payment_intent": "pi_3RiqQcGaTdPW19fu080IMVpj",
+      "payment_method": "pm_1RiqQbGaTdPW19fuL8HpJtqp",
+      "payment_method_details": {
+        "card": {
+          "amount_authorized": 10000,
+          "authorization_code": "015870",
+          "brand": "visa",
+          "checks": {
+            "address_line1_check": null,
+            "address_postal_code_check": null,
+            "cvc_check": "pass"
+          },
+          "country": "US",
+          "exp_month": 7,
+          "exp_year": 2046,
+          "extended_authorization": {
+            "status": "disabled"
+          },
+          "fingerprint": "Y0LQlCLQXPFhzVca",
+          "funding": "credit",
+          "incremental_authorization": {
+            "status": "unavailable"
+          },
+          "installments": null,
+          "last4": "4242",
+          "mandate": null,
+          "multicapture": {
+            "status": "unavailable"
+          },
+          "network": "visa",
+          "network_token": {
+            "used": false
+          },
+          "network_transaction_id": "894876811086776",
+          "overcapture": {
+            "maximum_amount_capturable": 10000,
+            "status": "unavailable"
+          },
+          "regulated_status": "unregulated",
+          "three_d_secure": null,
+          "wallet": null
+        },
+        "type": "card"
+      },
+      "radar_options": {},
+      "receipt_email": null,
+      "receipt_number": null,
+      "receipt_url": "https://pay.stripe.com/receipts/invoices/CAcaFwoVYWNjdF8xUmgzcmZHYVRkUFcxOWZ1KJj4t8MGMgar4EtMYiQ6LBb7-r8LkKf732MFu3OSjfKPWB4R4ENp1P6pqf62ra7INWXvjRo7UqufVz0m?s=ap",
+      "refunded": false,
+      "review": null,
+      "shipping": null,
+      "source": null,
+      "source_transfer": null,
+      "statement_descriptor": null,
+      "statement_descriptor_suffix": null,
+      "status": "succeeded",
+      "transfer_data": null,
+      "transfer_group": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": "6019ae5b-82df-4441-98da-7b06b1e8ef97"
+  },
+  "type": "charge.succeeded"
+}
+[2025-07-09 05:20:25.374] ✅ Verified Event Type: charge.succeeded
+Payload: {"id":"ch_3RiqQcGaTdPW19fu0tJzat2F","object":"charge","amount":10000,"amount_captured":10000,"amount_refunded":0,"application":null,"application_fee":null,"application_fee_amount":null,"balance_transaction":"txn_3RiqQcGaTdPW19fu0itsu0Gr","billing_details":{"address":{"city":null,"country":"IN","line1":null,"line2":null,"postal_code":null,"state":null},"email":"devuser.sinjan@yopmail.com","name":"Jhon Doe","phone":null,"tax_id":null},"calculated_statement_descriptor":"Stripe","captured":true,"created":1752038423,"currency":"usd","customer":"cus_ScLSnxFc0AVs6n","description":"Subscription creation","destination":null,"dispute":null,"disputed":false,"failure_balance_transaction":null,"failure_code":null,"failure_message":null,"fraud_details":{},"livemode":false,"metadata":{},"on_behalf_of":null,"order":null,"outcome":{"advice_code":null,"network_advice_code":null,"network_decline_code":null,"network_status":"approved_by_network","reason":null,"risk_level":"normal","risk_score":36,"seller_message":"Payment complete.","type":"authorized"},"paid":true,"payment_intent":"pi_3RiqQcGaTdPW19fu080IMVpj","payment_method":"pm_1RiqQbGaTdPW19fuL8HpJtqp","payment_method_details":{"card":{"amount_authorized":10000,"authorization_code":"015870","brand":"visa","checks":{"address_line1_check":null,"address_postal_code_check":null,"cvc_check":"pass"},"country":"US","exp_month":7,"exp_year":2046,"extended_authorization":{"status":"disabled"},"fingerprint":"Y0LQlCLQXPFhzVca","funding":"credit","incremental_authorization":{"status":"unavailable"},"installments":null,"last4":"4242","mandate":null,"multicapture":{"status":"unavailable"},"network":"visa","network_token":{"used":false},"network_transaction_id":"894876811086776","overcapture":{"maximum_amount_capturable":10000,"status":"unavailable"},"regulated_status":"unregulated","three_d_secure":null,"wallet":null},"type":"card"},"radar_options":{},"receipt_email":null,"receipt_number":null,"receipt_url":"https://pay.stripe.com/receipts/invoices/CAcaFwoVYWNjdF8xUmgzcmZHYVRkUFcxOWZ1KJj4t8MGMgar4EtMYiQ6LBb7-r8LkKf732MFu3OSjfKPWB4R4ENp1P6pqf62ra7INWXvjRo7UqufVz0m?s=ap","refunded":false,"review":null,"shipping":null,"source":null,"source_transfer":null,"statement_descriptor":null,"statement_descriptor_suffix":null,"status":"succeeded","transfer_data":null,"transfer_group":null}
+[2025-07-09 05:20:25.375] ℹ️ Unhandled event type: charge.succeeded
+[2025-07-09 05:20:25.375] ✅ Webhook processed successfully
+[2025-07-09 05:20:25.378] Incoming Webhook at 2025-07-09T05:20:25.378Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"1629","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=41997af3e6c328450f01849110309eac04b110d52aee6d69a90260f496f6ea0f,v0=4aa951ca22c9edb07334346360325cecbb401e0875840feca20d5f5b34e56311","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_1RiqQfGaTdPW19fup1KgY3wo",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038423,
+  "data": {
+    "object": {
+      "id": "pm_1RiqQbGaTdPW19fuL8HpJtqp",
+      "object": "payment_method",
+      "allow_redisplay": "limited",
+      "billing_details": {
+        "address": {
+          "city": null,
+          "country": "IN",
+          "line1": null,
+          "line2": null,
+          "postal_code": null,
+          "state": null
+        },
+        "email": "devuser.sinjan@yopmail.com",
+        "name": "Jhon Doe",
+        "phone": null,
+        "tax_id": null
+      },
+      "card": {
+        "brand": "visa",
+        "checks": {
+          "address_line1_check": null,
+          "address_postal_code_check": null,
+          "cvc_check": "pass"
+        },
+        "country": "US",
+        "display_brand": "visa",
+        "exp_month": 7,
+        "exp_year": 2046,
+        "fingerprint": "Y0LQlCLQXPFhzVca",
+        "funding": "credit",
+        "generated_from": null,
+        "last4": "4242",
+        "networks": {
+          "available": [
+            "visa"
+          ],
+          "preferred": null
+        },
+        "regulated_status": "unregulated",
+        "three_d_secure_usage": {
+          "supported": true
+        },
+        "wallet": null
+      },
+      "created": 1752038422,
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "livemode": false,
+      "metadata": {},
+      "type": "card"
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": "6019ae5b-82df-4441-98da-7b06b1e8ef97"
+  },
+  "type": "payment_method.attached"
+}
+[2025-07-09 05:20:25.382] ✅ Verified Event Type: payment_method.attached
+Payload: {"id":"pm_1RiqQbGaTdPW19fuL8HpJtqp","object":"payment_method","allow_redisplay":"limited","billing_details":{"address":{"city":null,"country":"IN","line1":null,"line2":null,"postal_code":null,"state":null},"email":"devuser.sinjan@yopmail.com","name":"Jhon Doe","phone":null,"tax_id":null},"card":{"brand":"visa","checks":{"address_line1_check":null,"address_postal_code_check":null,"cvc_check":"pass"},"country":"US","display_brand":"visa","exp_month":7,"exp_year":2046,"fingerprint":"Y0LQlCLQXPFhzVca","funding":"credit","generated_from":null,"last4":"4242","networks":{"available":["visa"],"preferred":null},"regulated_status":"unregulated","three_d_secure_usage":{"supported":true},"wallet":null},"created":1752038422,"customer":"cus_ScLSnxFc0AVs6n","livemode":false,"metadata":{},"type":"card"}
+[2025-07-09 05:20:25.383] ℹ️ Unhandled event type: payment_method.attached
+[2025-07-09 05:20:25.384] ✅ Webhook processed successfully
+[2025-07-09 05:20:25.394] Incoming Webhook at 2025-07-09T05:20:25.394Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"3246","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=a2eff38cf6c7b00b542fbfe943262da8f12af0c1dc3b044f5dee3cc639f14d69,v0=fefc49dbf4fc243ec89165aed278cbfddb1481630d8ff8294eb9b3cee81478fa","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_1RiqQfGaTdPW19fuJvN1G79S",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038425,
+  "data": {
+    "object": {
+      "id": "cs_test_a1M5xWsssCYaqJDabdfyVuS9oITLRANGcuaTeBP42s0AxtAecm9fdZQd25",
+      "object": "checkout.session",
+      "adaptive_pricing": null,
+      "after_expiration": null,
+      "allow_promotion_codes": null,
+      "amount_subtotal": 10000,
+      "amount_total": 10000,
+      "automatic_tax": {
+        "enabled": false,
+        "liability": null,
+        "provider": null,
+        "status": null
+      },
+      "billing_address_collection": null,
+      "cancel_url": "http://localhost:5173/cancel",
+      "client_reference_id": null,
+      "client_secret": null,
+      "collected_information": {
+        "shipping_details": null
+      },
+      "consent": null,
+      "consent_collection": null,
+      "created": 1752038400,
+      "currency": "usd",
+      "currency_conversion": null,
+      "custom_fields": [],
+      "custom_text": {
+        "after_submit": null,
+        "shipping_address": null,
+        "submit": null,
+        "terms_of_service_acceptance": null
+      },
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "customer_creation": null,
+      "customer_details": {
+        "address": {
+          "city": null,
+          "country": "IN",
+          "line1": null,
+          "line2": null,
+          "postal_code": null,
+          "state": null
+        },
+        "email": "devuser.sinjan@yopmail.com",
+        "name": "Jhon Doe",
+        "phone": null,
+        "tax_exempt": "none",
+        "tax_ids": []
+      },
+      "customer_email": null,
+      "discounts": [],
+      "expires_at": 1752124800,
+      "invoice": "in_1RiqQeGaTdPW19fuzNpicZSK",
+      "invoice_creation": null,
+      "livemode": false,
+      "locale": null,
+      "metadata": {},
+      "mode": "subscription",
+      "origin_context": null,
+      "payment_intent": null,
+      "payment_link": null,
+      "payment_method_collection": "always",
+      "payment_method_configuration_details": null,
+      "payment_method_options": {
+        "card": {
+          "request_three_d_secure": "automatic"
+        }
+      },
+      "payment_method_types": [
+        "card"
+      ],
+      "payment_status": "paid",
+      "permissions": null,
+      "phone_number_collection": {
+        "enabled": false
+      },
+      "recovered_from": null,
+      "saved_payment_method_options": {
+        "allow_redisplay_filters": [
+          "always"
+        ],
+        "payment_method_remove": "disabled",
+        "payment_method_save": null
+      },
+      "setup_intent": null,
+      "shipping_address_collection": null,
+      "shipping_cost": null,
+      "shipping_options": [],
+      "status": "complete",
+      "submit_type": null,
+      "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX",
+      "success_url": "http://localhost:5173/success?session_id={CHECKOUT_SESSION_ID}",
+      "total_details": {
+        "amount_discount": 0,
+        "amount_shipping": 0,
+        "amount_tax": 0
+      },
+      "ui_mode": "hosted",
+      "url": null,
+      "wallet_options": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": null
+  },
+  "type": "checkout.session.completed"
+}
+[2025-07-09 05:20:25.397] ✅ Verified Event Type: checkout.session.completed
+Payload: {"id":"cs_test_a1M5xWsssCYaqJDabdfyVuS9oITLRANGcuaTeBP42s0AxtAecm9fdZQd25","object":"checkout.session","adaptive_pricing":null,"after_expiration":null,"allow_promotion_codes":null,"amount_subtotal":10000,"amount_total":10000,"automatic_tax":{"enabled":false,"liability":null,"provider":null,"status":null},"billing_address_collection":null,"cancel_url":"http://localhost:5173/cancel","client_reference_id":null,"client_secret":null,"collected_information":{"shipping_details":null},"consent":null,"consent_collection":null,"created":1752038400,"currency":"usd","currency_conversion":null,"custom_fields":[],"custom_text":{"after_submit":null,"shipping_address":null,"submit":null,"terms_of_service_acceptance":null},"customer":"cus_ScLSnxFc0AVs6n","customer_creation":null,"customer_details":{"address":{"city":null,"country":"IN","line1":null,"line2":null,"postal_code":null,"state":null},"email":"devuser.sinjan@yopmail.com","name":"Jhon Doe","phone":null,"tax_exempt":"none","tax_ids":[]},"customer_email":null,"discounts":[],"expires_at":1752124800,"invoice":"in_1RiqQeGaTdPW19fuzNpicZSK","invoice_creation":null,"livemode":false,"locale":null,"metadata":{},"mode":"subscription","origin_context":null,"payment_intent":null,"payment_link":null,"payment_method_collection":"always","payment_method_configuration_details":null,"payment_method_options":{"card":{"request_three_d_secure":"automatic"}},"payment_method_types":["card"],"payment_status":"paid","permissions":null,"phone_number_collection":{"enabled":false},"recovered_from":null,"saved_payment_method_options":{"allow_redisplay_filters":["always"],"payment_method_remove":"disabled","payment_method_save":null},"setup_intent":null,"shipping_address_collection":null,"shipping_cost":null,"shipping_options":[],"status":"complete","submit_type":null,"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX","success_url":"http://localhost:5173/success?session_id={CHECKOUT_SESSION_ID}","total_details":{"amount_discount":0,"amount_shipping":0,"amount_tax":0},"ui_mode":"hosted","url":null,"wallet_options":null}
+[2025-07-09 05:20:25.399] ℹ️ Unhandled event type: checkout.session.completed
+[2025-07-09 05:20:25.400] ✅ Webhook processed successfully
+[2025-07-09 05:20:25.642] Incoming Webhook at 2025-07-09T05:20:25.642Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"5602","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=4a060b7ce1a2e690ce1149c0600d6ea9d230281616e75f2fc63d667a1d290e25,v0=000efb97d4ac6b7a887c18df1a91a726bfe3b0f97e07170ddfa1c427cdb7d2e5","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_1RiqQfGaTdPW19fuX9LNl3Zx",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038424,
+  "data": {
+    "object": {
+      "id": "sub_1RiqQeGaTdPW19fu1zLQisjX",
+      "object": "subscription",
+      "application": null,
+      "application_fee_percent": null,
+      "automatic_tax": {
+        "disabled_reason": null,
+        "enabled": false,
+        "liability": null
+      },
+      "billing_cycle_anchor": 1752038422,
+      "billing_cycle_anchor_config": null,
+      "billing_mode": {
+        "type": "classic"
+      },
+      "billing_thresholds": null,
+      "cancel_at": null,
+      "cancel_at_period_end": false,
+      "canceled_at": null,
+      "cancellation_details": {
+        "comment": null,
+        "feedback": null,
+        "reason": null
+      },
+      "collection_method": "charge_automatically",
+      "created": 1752038422,
+      "currency": "usd",
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "days_until_due": null,
+      "default_payment_method": "pm_1RiqQbGaTdPW19fuL8HpJtqp",
+      "default_source": null,
+      "default_tax_rates": [],
+      "description": null,
+      "discounts": [],
+      "ended_at": null,
+      "invoice_settings": {
+        "account_tax_ids": null,
+        "issuer": {
+          "type": "self"
+        }
+      },
+      "items": {
+        "object": "list",
+        "data": [
+          {
+            "id": "si_Se8ik7f8BdnGnj",
+            "object": "subscription_item",
+            "billing_thresholds": null,
+            "created": 1752038423,
+            "current_period_end": 1754716822,
+            "current_period_start": 1752038422,
+            "discounts": [],
+            "metadata": {},
+            "plan": {
+              "id": "price_1Rh6mcGaTdPW19fu8X51Tv4q",
+              "object": "plan",
+              "active": true,
+              "amount": 10000,
+              "amount_decimal": "10000",
+              "billing_scheme": "per_unit",
+              "created": 1751624634,
+              "currency": "usd",
+              "interval": "month",
+              "interval_count": 1,
+              "livemode": false,
+              "metadata": {},
+              "meter": null,
+              "nickname": null,
+              "product": "prod_ScLTE4uLHsU71I",
+              "tiers_mode": null,
+              "transform_usage": null,
+              "trial_period_days": null,
+              "usage_type": "licensed"
+            },
+            "price": {
+              "id": "price_1Rh6mcGaTdPW19fu8X51Tv4q",
+              "object": "price",
+              "active": true,
+              "billing_scheme": "per_unit",
+              "created": 1751624634,
+              "currency": "usd",
+              "custom_unit_amount": null,
+              "livemode": false,
+              "lookup_key": null,
+              "metadata": {},
+              "nickname": null,
+              "product": "prod_ScLTE4uLHsU71I",
+              "recurring": {
+                "interval": "month",
+                "interval_count": 1,
+                "meter": null,
+                "trial_period_days": null,
+                "usage_type": "licensed"
+              },
+              "tax_behavior": "unspecified",
+              "tiers_mode": null,
+              "transform_quantity": null,
+              "type": "recurring",
+              "unit_amount": 10000,
+              "unit_amount_decimal": "10000"
+            },
+            "quantity": 1,
+            "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX",
+            "tax_rates": []
+          }
+        ],
+        "has_more": false,
+        "total_count": 1,
+        "url": "/v1/subscription_items?subscription=sub_1RiqQeGaTdPW19fu1zLQisjX"
+      },
+      "latest_invoice": "in_1RiqQeGaTdPW19fuzNpicZSK",
+      "livemode": false,
+      "metadata": {},
+      "next_pending_invoice_item_invoice": null,
+      "on_behalf_of": null,
+      "pause_collection": null,
+      "payment_settings": {
+        "payment_method_options": {
+          "acss_debit": null,
+          "bancontact": null,
+          "card": {
+            "network": null,
+            "request_three_d_secure": "automatic"
+          },
+          "customer_balance": null,
+          "konbini": null,
+          "sepa_debit": null,
+          "us_bank_account": null
+        },
+        "payment_method_types": [
+          "card"
+        ],
+        "save_default_payment_method": "off"
+      },
+      "pending_invoice_item_interval": null,
+      "pending_setup_intent": null,
+      "pending_update": null,
+      "plan": {
+        "id": "price_1Rh6mcGaTdPW19fu8X51Tv4q",
+        "object": "plan",
+        "active": true,
+        "amount": 10000,
+        "amount_decimal": "10000",
+        "billing_scheme": "per_unit",
+        "created": 1751624634,
+        "currency": "usd",
+        "interval": "month",
+        "interval_count": 1,
+        "livemode": false,
+        "metadata": {},
+        "meter": null,
+        "nickname": null,
+        "product": "prod_ScLTE4uLHsU71I",
+        "tiers_mode": null,
+        "transform_usage": null,
+        "trial_period_days": null,
+        "usage_type": "licensed"
+      },
+      "quantity": 1,
+      "schedule": null,
+      "start_date": 1752038422,
+      "status": "active",
+      "test_clock": null,
+      "transfer_data": null,
+      "trial_end": null,
+      "trial_settings": {
+        "end_behavior": {
+          "missing_payment_method": "create_invoice"
+        }
+      },
+      "trial_start": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": "6019ae5b-82df-4441-98da-7b06b1e8ef97"
+  },
+  "type": "customer.subscription.created"
+}
+[2025-07-09 05:20:25.652] ✅ Verified Event Type: customer.subscription.created
+Payload: {"id":"sub_1RiqQeGaTdPW19fu1zLQisjX","object":"subscription","application":null,"application_fee_percent":null,"automatic_tax":{"disabled_reason":null,"enabled":false,"liability":null},"billing_cycle_anchor":1752038422,"billing_cycle_anchor_config":null,"billing_mode":{"type":"classic"},"billing_thresholds":null,"cancel_at":null,"cancel_at_period_end":false,"canceled_at":null,"cancellation_details":{"comment":null,"feedback":null,"reason":null},"collection_method":"charge_automatically","created":1752038422,"currency":"usd","customer":"cus_ScLSnxFc0AVs6n","days_until_due":null,"default_payment_method":"pm_1RiqQbGaTdPW19fuL8HpJtqp","default_source":null,"default_tax_rates":[],"description":null,"discounts":[],"ended_at":null,"invoice_settings":{"account_tax_ids":null,"issuer":{"type":"self"}},"items":{"object":"list","data":[{"id":"si_Se8ik7f8BdnGnj","object":"subscription_item","billing_thresholds":null,"created":1752038423,"current_period_end":1754716822,"current_period_start":1752038422,"discounts":[],"metadata":{},"plan":{"id":"price_1Rh6mcGaTdPW19fu8X51Tv4q","object":"plan","active":true,"amount":10000,"amount_decimal":"10000","billing_scheme":"per_unit","created":1751624634,"currency":"usd","interval":"month","interval_count":1,"livemode":false,"metadata":{},"meter":null,"nickname":null,"product":"prod_ScLTE4uLHsU71I","tiers_mode":null,"transform_usage":null,"trial_period_days":null,"usage_type":"licensed"},"price":{"id":"price_1Rh6mcGaTdPW19fu8X51Tv4q","object":"price","active":true,"billing_scheme":"per_unit","created":1751624634,"currency":"usd","custom_unit_amount":null,"livemode":false,"lookup_key":null,"metadata":{},"nickname":null,"product":"prod_ScLTE4uLHsU71I","recurring":{"interval":"month","interval_count":1,"meter":null,"trial_period_days":null,"usage_type":"licensed"},"tax_behavior":"unspecified","tiers_mode":null,"transform_quantity":null,"type":"recurring","unit_amount":10000,"unit_amount_decimal":"10000"},"quantity":1,"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX","tax_rates":[]}],"has_more":false,"total_count":1,"url":"/v1/subscription_items?subscription=sub_1RiqQeGaTdPW19fu1zLQisjX"},"latest_invoice":"in_1RiqQeGaTdPW19fuzNpicZSK","livemode":false,"metadata":{},"next_pending_invoice_item_invoice":null,"on_behalf_of":null,"pause_collection":null,"payment_settings":{"payment_method_options":{"acss_debit":null,"bancontact":null,"card":{"network":null,"request_three_d_secure":"automatic"},"customer_balance":null,"konbini":null,"sepa_debit":null,"us_bank_account":null},"payment_method_types":["card"],"save_default_payment_method":"off"},"pending_invoice_item_interval":null,"pending_setup_intent":null,"pending_update":null,"plan":{"id":"price_1Rh6mcGaTdPW19fu8X51Tv4q","object":"plan","active":true,"amount":10000,"amount_decimal":"10000","billing_scheme":"per_unit","created":1751624634,"currency":"usd","interval":"month","interval_count":1,"livemode":false,"metadata":{},"meter":null,"nickname":null,"product":"prod_ScLTE4uLHsU71I","tiers_mode":null,"transform_usage":null,"trial_period_days":null,"usage_type":"licensed"},"quantity":1,"schedule":null,"start_date":1752038422,"status":"active","test_clock":null,"transfer_data":null,"trial_end":null,"trial_settings":{"end_behavior":{"missing_payment_method":"create_invoice"}},"trial_start":null}
+[2025-07-09 05:20:25.653] ℹ️ Unhandled event type: customer.subscription.created
+[2025-07-09 05:20:25.654] ✅ Webhook processed successfully
+[2025-07-09 05:20:25.659] Incoming Webhook at 2025-07-09T05:20:25.659Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"1980","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=4556b5c43e97b16fb5c112457efc75d0a056d39b52cee0b8de5210a8ffe0aadb,v0=9ed0135a3c8b8395f7dea2e14dfe9479ea38e514569b1080615ce54466fd33ea","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_3RiqQcGaTdPW19fu0BqOnrol",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038423,
+  "data": {
+    "object": {
+      "id": "pi_3RiqQcGaTdPW19fu080IMVpj",
+      "object": "payment_intent",
+      "amount": 10000,
+      "amount_capturable": 0,
+      "amount_details": {
+        "tip": {}
+      },
+      "amount_received": 10000,
+      "application": null,
+      "application_fee_amount": null,
+      "automatic_payment_methods": null,
+      "canceled_at": null,
+      "cancellation_reason": null,
+      "capture_method": "automatic",
+      "client_secret": "pi_3RiqQcGaTdPW19fu080IMVpj_secret_wmc6lqV4Sla7MpHycrZf5MXtJ",
+      "confirmation_method": "automatic",
+      "created": 1752038422,
+      "currency": "usd",
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "description": "Subscription creation",
+      "last_payment_error": null,
+      "latest_charge": "ch_3RiqQcGaTdPW19fu0tJzat2F",
+      "livemode": false,
+      "metadata": {},
+      "next_action": null,
+      "on_behalf_of": null,
+      "payment_method": "pm_1RiqQbGaTdPW19fuL8HpJtqp",
+      "payment_method_configuration_details": null,
+      "payment_method_options": {
+        "card": {
+          "installments": null,
+          "mandate_options": null,
+          "network": null,
+          "request_three_d_secure": "automatic",
+          "setup_future_usage": "off_session"
+        }
+      },
+      "payment_method_types": [
+        "card"
+      ],
+      "processing": null,
+      "receipt_email": null,
+      "review": null,
+      "setup_future_usage": "off_session",
+      "shipping": null,
+      "source": null,
+      "statement_descriptor": null,
+      "statement_descriptor_suffix": null,
+      "status": "succeeded",
+      "transfer_data": null,
+      "transfer_group": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": "6019ae5b-82df-4441-98da-7b06b1e8ef97"
+  },
+  "type": "payment_intent.succeeded"
+}
+[2025-07-09 05:20:25.665] ✅ Verified Event Type: payment_intent.succeeded
+Payload: {"id":"pi_3RiqQcGaTdPW19fu080IMVpj","object":"payment_intent","amount":10000,"amount_capturable":0,"amount_details":{"tip":{}},"amount_received":10000,"application":null,"application_fee_amount":null,"automatic_payment_methods":null,"canceled_at":null,"cancellation_reason":null,"capture_method":"automatic","client_secret":"pi_3RiqQcGaTdPW19fu080IMVpj_secret_wmc6lqV4Sla7MpHycrZf5MXtJ","confirmation_method":"automatic","created":1752038422,"currency":"usd","customer":"cus_ScLSnxFc0AVs6n","description":"Subscription creation","last_payment_error":null,"latest_charge":"ch_3RiqQcGaTdPW19fu0tJzat2F","livemode":false,"metadata":{},"next_action":null,"on_behalf_of":null,"payment_method":"pm_1RiqQbGaTdPW19fuL8HpJtqp","payment_method_configuration_details":null,"payment_method_options":{"card":{"installments":null,"mandate_options":null,"network":null,"request_three_d_secure":"automatic","setup_future_usage":"off_session"}},"payment_method_types":["card"],"processing":null,"receipt_email":null,"review":null,"setup_future_usage":"off_session","shipping":null,"source":null,"statement_descriptor":null,"statement_descriptor_suffix":null,"status":"succeeded","transfer_data":null,"transfer_group":null}
+[2025-07-09 05:20:25.667] ℹ️ Unhandled event type: payment_intent.succeeded
+[2025-07-09 05:20:25.668] ✅ Webhook processed successfully
+[2025-07-09 05:20:25.673] Incoming Webhook at 2025-07-09T05:20:25.673Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"2208","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=3a8f0293d9cb54963d97732a48646e3e49228746b9d14c64aa12a5501d28f8fd,v0=d9b2eddb111f74b85e849885fe140139338e9f8bc6d9c37e3a55e2e7b354c898","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_3RiqQcGaTdPW19fu0Hewnu85",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038422,
+  "data": {
+    "object": {
+      "id": "pi_3RiqQcGaTdPW19fu080IMVpj",
+      "object": "payment_intent",
+      "amount": 10000,
+      "amount_capturable": 0,
+      "amount_details": {
+        "tip": {}
+      },
+      "amount_received": 0,
+      "application": null,
+      "application_fee_amount": null,
+      "automatic_payment_methods": null,
+      "canceled_at": null,
+      "cancellation_reason": null,
+      "capture_method": "automatic",
+      "client_secret": "pi_3RiqQcGaTdPW19fu080IMVpj_secret_wmc6lqV4Sla7MpHycrZf5MXtJ",
+      "confirmation_method": "automatic",
+      "created": 1752038422,
+      "currency": "usd",
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "description": "Subscription creation",
+      "last_payment_error": null,
+      "latest_charge": null,
+      "livemode": false,
+      "metadata": {},
+      "next_action": null,
+      "on_behalf_of": null,
+      "payment_method": null,
+      "payment_method_configuration_details": null,
+      "payment_method_options": {
+        "amazon_pay": {
+          "express_checkout_element_session_id": null
+        },
+        "card": {
+          "installments": null,
+          "mandate_options": null,
+          "network": null,
+          "request_three_d_secure": "automatic"
+        },
+        "cashapp": {},
+        "klarna": {
+          "preferred_locale": null
+        },
+        "link": {
+          "persistent_token": null
+        }
+      },
+      "payment_method_types": [
+        "amazon_pay",
+        "card",
+        "cashapp",
+        "klarna",
+        "link"
+      ],
+      "processing": null,
+      "receipt_email": null,
+      "review": null,
+      "setup_future_usage": "off_session",
+      "shipping": null,
+      "source": null,
+      "statement_descriptor": null,
+      "statement_descriptor_suffix": null,
+      "status": "requires_payment_method",
+      "transfer_data": null,
+      "transfer_group": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": "6019ae5b-82df-4441-98da-7b06b1e8ef97"
+  },
+  "type": "payment_intent.created"
+}
+[2025-07-09 05:20:25.677] ✅ Verified Event Type: payment_intent.created
+Payload: {"id":"pi_3RiqQcGaTdPW19fu080IMVpj","object":"payment_intent","amount":10000,"amount_capturable":0,"amount_details":{"tip":{}},"amount_received":0,"application":null,"application_fee_amount":null,"automatic_payment_methods":null,"canceled_at":null,"cancellation_reason":null,"capture_method":"automatic","client_secret":"pi_3RiqQcGaTdPW19fu080IMVpj_secret_wmc6lqV4Sla7MpHycrZf5MXtJ","confirmation_method":"automatic","created":1752038422,"currency":"usd","customer":"cus_ScLSnxFc0AVs6n","description":"Subscription creation","last_payment_error":null,"latest_charge":null,"livemode":false,"metadata":{},"next_action":null,"on_behalf_of":null,"payment_method":null,"payment_method_configuration_details":null,"payment_method_options":{"amazon_pay":{"express_checkout_element_session_id":null},"card":{"installments":null,"mandate_options":null,"network":null,"request_three_d_secure":"automatic"},"cashapp":{},"klarna":{"preferred_locale":null},"link":{"persistent_token":null}},"payment_method_types":["amazon_pay","card","cashapp","klarna","link"],"processing":null,"receipt_email":null,"review":null,"setup_future_usage":"off_session","shipping":null,"source":null,"statement_descriptor":null,"statement_descriptor_suffix":null,"status":"requires_payment_method","transfer_data":null,"transfer_group":null}
+[2025-07-09 05:20:25.677] ℹ️ Unhandled event type: payment_intent.created
+[2025-07-09 05:20:25.679] ✅ Webhook processed successfully
+[2025-07-09 05:20:25.789] Incoming Webhook at 2025-07-09T05:20:25.789Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"5469","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=5782ce22e84d4eefd058f9cdc3571dc72c33d457e5d5839565d630a363352296,v0=7b79d953ba3ec527f7bec08c6b1fa58ae94b216d82002c23f8e1b8fc4c3aee6f","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_1RiqQfGaTdPW19fujcqvKWHt",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038424,
+  "data": {
+    "object": {
+      "id": "in_1RiqQeGaTdPW19fuzNpicZSK",
+      "object": "invoice",
+      "account_country": "US",
+      "account_name": "New business sandbox",
+      "account_tax_ids": null,
+      "amount_due": 10000,
+      "amount_overpaid": 0,
+      "amount_paid": 10000,
+      "amount_remaining": 0,
+      "amount_shipping": 0,
+      "application": null,
+      "attempt_count": 0,
+      "attempted": true,
+      "auto_advance": false,
+      "automatic_tax": {
+        "disabled_reason": null,
+        "enabled": false,
+        "liability": null,
+        "provider": null,
+        "status": null
+      },
+      "automatically_finalizes_at": null,
+      "billing_reason": "subscription_create",
+      "collection_method": "charge_automatically",
+      "created": 1752038422,
+      "currency": "usd",
+      "custom_fields": null,
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "customer_address": null,
+      "customer_email": "devuser.sinjan@yopmail.com",
+      "customer_name": null,
+      "customer_phone": null,
+      "customer_shipping": null,
+      "customer_tax_exempt": "none",
+      "customer_tax_ids": [],
+      "default_payment_method": null,
+      "default_source": null,
+      "default_tax_rates": [],
+      "description": null,
+      "discounts": [],
+      "due_date": null,
+      "effective_at": 1752038422,
+      "ending_balance": 0,
+      "footer": null,
+      "from_invoice": null,
+      "hosted_invoice_url": "https://invoice.stripe.com/i/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5?s=ap",
+      "invoice_pdf": "https://pay.stripe.com/invoice/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5/pdf?s=ap",
+      "issuer": {
+        "type": "self"
+      },
+      "last_finalization_error": null,
+      "latest_revision": null,
+      "lines": {
+        "object": "list",
+        "data": [
+          {
+            "id": "il_1RiqQcGaTdPW19fuECwJ2wmE",
+            "object": "line_item",
+            "amount": 10000,
+            "currency": "usd",
+            "description": "1 × Basic (at $100.00 / month)",
+            "discount_amounts": [],
+            "discountable": true,
+            "discounts": [],
+            "invoice": "in_1RiqQeGaTdPW19fuzNpicZSK",
+            "livemode": false,
+            "metadata": {},
+            "parent": {
+              "invoice_item_details": null,
+              "subscription_item_details": {
+                "invoice_item": null,
+                "proration": false,
+                "proration_details": {
+                  "credited_items": null
+                },
+                "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX",
+                "subscription_item": "si_Se8ik7f8BdnGnj"
+              },
+              "type": "subscription_item_details"
+            },
+            "period": {
+              "end": 1754716822,
+              "start": 1752038422
+            },
+            "pretax_credit_amounts": [],
+            "pricing": {
+              "price_details": {
+                "price": "price_1Rh6mcGaTdPW19fu8X51Tv4q",
+                "product": "prod_ScLTE4uLHsU71I"
+              },
+              "type": "price_details",
+              "unit_amount_decimal": "10000"
+            },
+            "quantity": 1,
+            "taxes": []
+          }
+        ],
+        "has_more": false,
+        "total_count": 1,
+        "url": "/v1/invoices/in_1RiqQeGaTdPW19fuzNpicZSK/lines"
+      },
+      "livemode": false,
+      "metadata": {},
+      "next_payment_attempt": null,
+      "number": "OYWL7NRT-0035",
+      "on_behalf_of": null,
+      "parent": {
+        "quote_details": null,
+        "subscription_details": {
+          "metadata": {},
+          "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX"
+        },
+        "type": "subscription_details"
+      },
+      "payment_settings": {
+        "default_mandate": null,
+        "payment_method_options": {
+          "acss_debit": null,
+          "bancontact": null,
+          "card": {
+            "request_three_d_secure": "automatic"
+          },
+          "customer_balance": null,
+          "konbini": null,
+          "sepa_debit": null,
+          "us_bank_account": null
+        },
+        "payment_method_types": [
+          "card"
+        ]
+      },
+      "period_end": 1752038422,
+      "period_start": 1752038422,
+      "post_payment_credit_notes_amount": 0,
+      "pre_payment_credit_notes_amount": 0,
+      "receipt_number": null,
+      "rendering": null,
+      "shipping_cost": null,
+      "shipping_details": null,
+      "starting_balance": 0,
+      "statement_descriptor": null,
+      "status": "paid",
+      "status_transitions": {
+        "finalized_at": 1752038422,
+        "marked_uncollectible_at": null,
+        "paid_at": 1752038423,
+        "voided_at": null
+      },
+      "subtotal": 10000,
+      "subtotal_excluding_tax": 10000,
+      "test_clock": null,
+      "total": 10000,
+      "total_discount_amounts": [],
+      "total_excluding_tax": 10000,
+      "total_pretax_credit_amounts": [],
+      "total_taxes": [],
+      "webhooks_delivered_at": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": "6019ae5b-82df-4441-98da-7b06b1e8ef97"
+  },
+  "type": "invoice.created"
+}
+[2025-07-09 05:20:25.796] ✅ Verified Event Type: invoice.created
+Payload: {"id":"in_1RiqQeGaTdPW19fuzNpicZSK","object":"invoice","account_country":"US","account_name":"New business sandbox","account_tax_ids":null,"amount_due":10000,"amount_overpaid":0,"amount_paid":10000,"amount_remaining":0,"amount_shipping":0,"application":null,"attempt_count":0,"attempted":true,"auto_advance":false,"automatic_tax":{"disabled_reason":null,"enabled":false,"liability":null,"provider":null,"status":null},"automatically_finalizes_at":null,"billing_reason":"subscription_create","collection_method":"charge_automatically","created":1752038422,"currency":"usd","custom_fields":null,"customer":"cus_ScLSnxFc0AVs6n","customer_address":null,"customer_email":"devuser.sinjan@yopmail.com","customer_name":null,"customer_phone":null,"customer_shipping":null,"customer_tax_exempt":"none","customer_tax_ids":[],"default_payment_method":null,"default_source":null,"default_tax_rates":[],"description":null,"discounts":[],"due_date":null,"effective_at":1752038422,"ending_balance":0,"footer":null,"from_invoice":null,"hosted_invoice_url":"https://invoice.stripe.com/i/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5?s=ap","invoice_pdf":"https://pay.stripe.com/invoice/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5/pdf?s=ap","issuer":{"type":"self"},"last_finalization_error":null,"latest_revision":null,"lines":{"object":"list","data":[{"id":"il_1RiqQcGaTdPW19fuECwJ2wmE","object":"line_item","amount":10000,"currency":"usd","description":"1 × Basic (at $100.00 / month)","discount_amounts":[],"discountable":true,"discounts":[],"invoice":"in_1RiqQeGaTdPW19fuzNpicZSK","livemode":false,"metadata":{},"parent":{"invoice_item_details":null,"subscription_item_details":{"invoice_item":null,"proration":false,"proration_details":{"credited_items":null},"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX","subscription_item":"si_Se8ik7f8BdnGnj"},"type":"subscription_item_details"},"period":{"end":1754716822,"start":1752038422},"pretax_credit_amounts":[],"pricing":{"price_details":{"price":"price_1Rh6mcGaTdPW19fu8X51Tv4q","product":"prod_ScLTE4uLHsU71I"},"type":"price_details","unit_amount_decimal":"10000"},"quantity":1,"taxes":[]}],"has_more":false,"total_count":1,"url":"/v1/invoices/in_1RiqQeGaTdPW19fuzNpicZSK/lines"},"livemode":false,"metadata":{},"next_payment_attempt":null,"number":"OYWL7NRT-0035","on_behalf_of":null,"parent":{"quote_details":null,"subscription_details":{"metadata":{},"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX"},"type":"subscription_details"},"payment_settings":{"default_mandate":null,"payment_method_options":{"acss_debit":null,"bancontact":null,"card":{"request_three_d_secure":"automatic"},"customer_balance":null,"konbini":null,"sepa_debit":null,"us_bank_account":null},"payment_method_types":["card"]},"period_end":1752038422,"period_start":1752038422,"post_payment_credit_notes_amount":0,"pre_payment_credit_notes_amount":0,"receipt_number":null,"rendering":null,"shipping_cost":null,"shipping_details":null,"starting_balance":0,"statement_descriptor":null,"status":"paid","status_transitions":{"finalized_at":1752038422,"marked_uncollectible_at":null,"paid_at":1752038423,"voided_at":null},"subtotal":10000,"subtotal_excluding_tax":10000,"test_clock":null,"total":10000,"total_discount_amounts":[],"total_excluding_tax":10000,"total_pretax_credit_amounts":[],"total_taxes":[],"webhooks_delivered_at":null}
+[2025-07-09 05:20:25.799] ℹ️ Unhandled event type: invoice.created
+[2025-07-09 05:20:25.802] ✅ Webhook processed successfully
+[2025-07-09 05:20:25.843] Incoming Webhook at 2025-07-09T05:20:25.843Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"5471","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=f62b69d2b7a10bf72841c8bb63e26040d96a4eca2a7d9a3effff890adb379fb8,v0=0671ced501c310a2429208ca89a9ac5fb6ba915cdfc9c8efaecd2d45c7390053","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_1RiqQfGaTdPW19fuXPBJJXko",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038424,
+  "data": {
+    "object": {
+      "id": "in_1RiqQeGaTdPW19fuzNpicZSK",
+      "object": "invoice",
+      "account_country": "US",
+      "account_name": "New business sandbox",
+      "account_tax_ids": null,
+      "amount_due": 10000,
+      "amount_overpaid": 0,
+      "amount_paid": 10000,
+      "amount_remaining": 0,
+      "amount_shipping": 0,
+      "application": null,
+      "attempt_count": 0,
+      "attempted": true,
+      "auto_advance": false,
+      "automatic_tax": {
+        "disabled_reason": null,
+        "enabled": false,
+        "liability": null,
+        "provider": null,
+        "status": null
+      },
+      "automatically_finalizes_at": null,
+      "billing_reason": "subscription_create",
+      "collection_method": "charge_automatically",
+      "created": 1752038422,
+      "currency": "usd",
+      "custom_fields": null,
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "customer_address": null,
+      "customer_email": "devuser.sinjan@yopmail.com",
+      "customer_name": null,
+      "customer_phone": null,
+      "customer_shipping": null,
+      "customer_tax_exempt": "none",
+      "customer_tax_ids": [],
+      "default_payment_method": null,
+      "default_source": null,
+      "default_tax_rates": [],
+      "description": null,
+      "discounts": [],
+      "due_date": null,
+      "effective_at": 1752038422,
+      "ending_balance": 0,
+      "footer": null,
+      "from_invoice": null,
+      "hosted_invoice_url": "https://invoice.stripe.com/i/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5?s=ap",
+      "invoice_pdf": "https://pay.stripe.com/invoice/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5/pdf?s=ap",
+      "issuer": {
+        "type": "self"
+      },
+      "last_finalization_error": null,
+      "latest_revision": null,
+      "lines": {
+        "object": "list",
+        "data": [
+          {
+            "id": "il_1RiqQcGaTdPW19fuECwJ2wmE",
+            "object": "line_item",
+            "amount": 10000,
+            "currency": "usd",
+            "description": "1 × Basic (at $100.00 / month)",
+            "discount_amounts": [],
+            "discountable": true,
+            "discounts": [],
+            "invoice": "in_1RiqQeGaTdPW19fuzNpicZSK",
+            "livemode": false,
+            "metadata": {},
+            "parent": {
+              "invoice_item_details": null,
+              "subscription_item_details": {
+                "invoice_item": null,
+                "proration": false,
+                "proration_details": {
+                  "credited_items": null
+                },
+                "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX",
+                "subscription_item": "si_Se8ik7f8BdnGnj"
+              },
+              "type": "subscription_item_details"
+            },
+            "period": {
+              "end": 1754716822,
+              "start": 1752038422
+            },
+            "pretax_credit_amounts": [],
+            "pricing": {
+              "price_details": {
+                "price": "price_1Rh6mcGaTdPW19fu8X51Tv4q",
+                "product": "prod_ScLTE4uLHsU71I"
+              },
+              "type": "price_details",
+              "unit_amount_decimal": "10000"
+            },
+            "quantity": 1,
+            "taxes": []
+          }
+        ],
+        "has_more": false,
+        "total_count": 1,
+        "url": "/v1/invoices/in_1RiqQeGaTdPW19fuzNpicZSK/lines"
+      },
+      "livemode": false,
+      "metadata": {},
+      "next_payment_attempt": null,
+      "number": "OYWL7NRT-0035",
+      "on_behalf_of": null,
+      "parent": {
+        "quote_details": null,
+        "subscription_details": {
+          "metadata": {},
+          "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX"
+        },
+        "type": "subscription_details"
+      },
+      "payment_settings": {
+        "default_mandate": null,
+        "payment_method_options": {
+          "acss_debit": null,
+          "bancontact": null,
+          "card": {
+            "request_three_d_secure": "automatic"
+          },
+          "customer_balance": null,
+          "konbini": null,
+          "sepa_debit": null,
+          "us_bank_account": null
+        },
+        "payment_method_types": [
+          "card"
+        ]
+      },
+      "period_end": 1752038422,
+      "period_start": 1752038422,
+      "post_payment_credit_notes_amount": 0,
+      "pre_payment_credit_notes_amount": 0,
+      "receipt_number": null,
+      "rendering": null,
+      "shipping_cost": null,
+      "shipping_details": null,
+      "starting_balance": 0,
+      "statement_descriptor": null,
+      "status": "paid",
+      "status_transitions": {
+        "finalized_at": 1752038422,
+        "marked_uncollectible_at": null,
+        "paid_at": 1752038423,
+        "voided_at": null
+      },
+      "subtotal": 10000,
+      "subtotal_excluding_tax": 10000,
+      "test_clock": null,
+      "total": 10000,
+      "total_discount_amounts": [],
+      "total_excluding_tax": 10000,
+      "total_pretax_credit_amounts": [],
+      "total_taxes": [],
+      "webhooks_delivered_at": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": "6019ae5b-82df-4441-98da-7b06b1e8ef97"
+  },
+  "type": "invoice.finalized"
+}
+[2025-07-09 05:20:25.846] ✅ Verified Event Type: invoice.finalized
+Payload: {"id":"in_1RiqQeGaTdPW19fuzNpicZSK","object":"invoice","account_country":"US","account_name":"New business sandbox","account_tax_ids":null,"amount_due":10000,"amount_overpaid":0,"amount_paid":10000,"amount_remaining":0,"amount_shipping":0,"application":null,"attempt_count":0,"attempted":true,"auto_advance":false,"automatic_tax":{"disabled_reason":null,"enabled":false,"liability":null,"provider":null,"status":null},"automatically_finalizes_at":null,"billing_reason":"subscription_create","collection_method":"charge_automatically","created":1752038422,"currency":"usd","custom_fields":null,"customer":"cus_ScLSnxFc0AVs6n","customer_address":null,"customer_email":"devuser.sinjan@yopmail.com","customer_name":null,"customer_phone":null,"customer_shipping":null,"customer_tax_exempt":"none","customer_tax_ids":[],"default_payment_method":null,"default_source":null,"default_tax_rates":[],"description":null,"discounts":[],"due_date":null,"effective_at":1752038422,"ending_balance":0,"footer":null,"from_invoice":null,"hosted_invoice_url":"https://invoice.stripe.com/i/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5?s=ap","invoice_pdf":"https://pay.stripe.com/invoice/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5/pdf?s=ap","issuer":{"type":"self"},"last_finalization_error":null,"latest_revision":null,"lines":{"object":"list","data":[{"id":"il_1RiqQcGaTdPW19fuECwJ2wmE","object":"line_item","amount":10000,"currency":"usd","description":"1 × Basic (at $100.00 / month)","discount_amounts":[],"discountable":true,"discounts":[],"invoice":"in_1RiqQeGaTdPW19fuzNpicZSK","livemode":false,"metadata":{},"parent":{"invoice_item_details":null,"subscription_item_details":{"invoice_item":null,"proration":false,"proration_details":{"credited_items":null},"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX","subscription_item":"si_Se8ik7f8BdnGnj"},"type":"subscription_item_details"},"period":{"end":1754716822,"start":1752038422},"pretax_credit_amounts":[],"pricing":{"price_details":{"price":"price_1Rh6mcGaTdPW19fu8X51Tv4q","product":"prod_ScLTE4uLHsU71I"},"type":"price_details","unit_amount_decimal":"10000"},"quantity":1,"taxes":[]}],"has_more":false,"total_count":1,"url":"/v1/invoices/in_1RiqQeGaTdPW19fuzNpicZSK/lines"},"livemode":false,"metadata":{},"next_payment_attempt":null,"number":"OYWL7NRT-0035","on_behalf_of":null,"parent":{"quote_details":null,"subscription_details":{"metadata":{},"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX"},"type":"subscription_details"},"payment_settings":{"default_mandate":null,"payment_method_options":{"acss_debit":null,"bancontact":null,"card":{"request_three_d_secure":"automatic"},"customer_balance":null,"konbini":null,"sepa_debit":null,"us_bank_account":null},"payment_method_types":["card"]},"period_end":1752038422,"period_start":1752038422,"post_payment_credit_notes_amount":0,"pre_payment_credit_notes_amount":0,"receipt_number":null,"rendering":null,"shipping_cost":null,"shipping_details":null,"starting_balance":0,"statement_descriptor":null,"status":"paid","status_transitions":{"finalized_at":1752038422,"marked_uncollectible_at":null,"paid_at":1752038423,"voided_at":null},"subtotal":10000,"subtotal_excluding_tax":10000,"test_clock":null,"total":10000,"total_discount_amounts":[],"total_excluding_tax":10000,"total_pretax_credit_amounts":[],"total_taxes":[],"webhooks_delivered_at":null}
+[2025-07-09 05:20:25.848] ℹ️ Unhandled event type: invoice.finalized
+[2025-07-09 05:20:25.849] ✅ Webhook processed successfully
+[2025-07-09 05:20:25.902] Incoming Webhook at 2025-07-09T05:20:25.902Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"5466","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=33cce33fbd4da598ed24b617b032833293f0b09971f6fb2212170da7e55d7242,v0=4860265f5996f1ba16376157361040c0a2dd5f8f909d9b853d4ac6100057a0c4","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_1RiqQfGaTdPW19fuiQAMToaC",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038424,
+  "data": {
+    "object": {
+      "id": "in_1RiqQeGaTdPW19fuzNpicZSK",
+      "object": "invoice",
+      "account_country": "US",
+      "account_name": "New business sandbox",
+      "account_tax_ids": null,
+      "amount_due": 10000,
+      "amount_overpaid": 0,
+      "amount_paid": 10000,
+      "amount_remaining": 0,
+      "amount_shipping": 0,
+      "application": null,
+      "attempt_count": 0,
+      "attempted": true,
+      "auto_advance": false,
+      "automatic_tax": {
+        "disabled_reason": null,
+        "enabled": false,
+        "liability": null,
+        "provider": null,
+        "status": null
+      },
+      "automatically_finalizes_at": null,
+      "billing_reason": "subscription_create",
+      "collection_method": "charge_automatically",
+      "created": 1752038422,
+      "currency": "usd",
+      "custom_fields": null,
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "customer_address": null,
+      "customer_email": "devuser.sinjan@yopmail.com",
+      "customer_name": null,
+      "customer_phone": null,
+      "customer_shipping": null,
+      "customer_tax_exempt": "none",
+      "customer_tax_ids": [],
+      "default_payment_method": null,
+      "default_source": null,
+      "default_tax_rates": [],
+      "description": null,
+      "discounts": [],
+      "due_date": null,
+      "effective_at": 1752038422,
+      "ending_balance": 0,
+      "footer": null,
+      "from_invoice": null,
+      "hosted_invoice_url": "https://invoice.stripe.com/i/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5?s=ap",
+      "invoice_pdf": "https://pay.stripe.com/invoice/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5/pdf?s=ap",
+      "issuer": {
+        "type": "self"
+      },
+      "last_finalization_error": null,
+      "latest_revision": null,
+      "lines": {
+        "object": "list",
+        "data": [
+          {
+            "id": "il_1RiqQcGaTdPW19fuECwJ2wmE",
+            "object": "line_item",
+            "amount": 10000,
+            "currency": "usd",
+            "description": "1 × Basic (at $100.00 / month)",
+            "discount_amounts": [],
+            "discountable": true,
+            "discounts": [],
+            "invoice": "in_1RiqQeGaTdPW19fuzNpicZSK",
+            "livemode": false,
+            "metadata": {},
+            "parent": {
+              "invoice_item_details": null,
+              "subscription_item_details": {
+                "invoice_item": null,
+                "proration": false,
+                "proration_details": {
+                  "credited_items": null
+                },
+                "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX",
+                "subscription_item": "si_Se8ik7f8BdnGnj"
+              },
+              "type": "subscription_item_details"
+            },
+            "period": {
+              "end": 1754716822,
+              "start": 1752038422
+            },
+            "pretax_credit_amounts": [],
+            "pricing": {
+              "price_details": {
+                "price": "price_1Rh6mcGaTdPW19fu8X51Tv4q",
+                "product": "prod_ScLTE4uLHsU71I"
+              },
+              "type": "price_details",
+              "unit_amount_decimal": "10000"
+            },
+            "quantity": 1,
+            "taxes": []
+          }
+        ],
+        "has_more": false,
+        "total_count": 1,
+        "url": "/v1/invoices/in_1RiqQeGaTdPW19fuzNpicZSK/lines"
+      },
+      "livemode": false,
+      "metadata": {},
+      "next_payment_attempt": null,
+      "number": "OYWL7NRT-0035",
+      "on_behalf_of": null,
+      "parent": {
+        "quote_details": null,
+        "subscription_details": {
+          "metadata": {},
+          "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX"
+        },
+        "type": "subscription_details"
+      },
+      "payment_settings": {
+        "default_mandate": null,
+        "payment_method_options": {
+          "acss_debit": null,
+          "bancontact": null,
+          "card": {
+            "request_three_d_secure": "automatic"
+          },
+          "customer_balance": null,
+          "konbini": null,
+          "sepa_debit": null,
+          "us_bank_account": null
+        },
+        "payment_method_types": [
+          "card"
+        ]
+      },
+      "period_end": 1752038422,
+      "period_start": 1752038422,
+      "post_payment_credit_notes_amount": 0,
+      "pre_payment_credit_notes_amount": 0,
+      "receipt_number": null,
+      "rendering": null,
+      "shipping_cost": null,
+      "shipping_details": null,
+      "starting_balance": 0,
+      "statement_descriptor": null,
+      "status": "paid",
+      "status_transitions": {
+        "finalized_at": 1752038422,
+        "marked_uncollectible_at": null,
+        "paid_at": 1752038423,
+        "voided_at": null
+      },
+      "subtotal": 10000,
+      "subtotal_excluding_tax": 10000,
+      "test_clock": null,
+      "total": 10000,
+      "total_discount_amounts": [],
+      "total_excluding_tax": 10000,
+      "total_pretax_credit_amounts": [],
+      "total_taxes": [],
+      "webhooks_delivered_at": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": "6019ae5b-82df-4441-98da-7b06b1e8ef97"
+  },
+  "type": "invoice.paid"
+}
+[2025-07-09 05:20:25.908] ✅ Verified Event Type: invoice.paid
+Payload: {"id":"in_1RiqQeGaTdPW19fuzNpicZSK","object":"invoice","account_country":"US","account_name":"New business sandbox","account_tax_ids":null,"amount_due":10000,"amount_overpaid":0,"amount_paid":10000,"amount_remaining":0,"amount_shipping":0,"application":null,"attempt_count":0,"attempted":true,"auto_advance":false,"automatic_tax":{"disabled_reason":null,"enabled":false,"liability":null,"provider":null,"status":null},"automatically_finalizes_at":null,"billing_reason":"subscription_create","collection_method":"charge_automatically","created":1752038422,"currency":"usd","custom_fields":null,"customer":"cus_ScLSnxFc0AVs6n","customer_address":null,"customer_email":"devuser.sinjan@yopmail.com","customer_name":null,"customer_phone":null,"customer_shipping":null,"customer_tax_exempt":"none","customer_tax_ids":[],"default_payment_method":null,"default_source":null,"default_tax_rates":[],"description":null,"discounts":[],"due_date":null,"effective_at":1752038422,"ending_balance":0,"footer":null,"from_invoice":null,"hosted_invoice_url":"https://invoice.stripe.com/i/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5?s=ap","invoice_pdf":"https://pay.stripe.com/invoice/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5/pdf?s=ap","issuer":{"type":"self"},"last_finalization_error":null,"latest_revision":null,"lines":{"object":"list","data":[{"id":"il_1RiqQcGaTdPW19fuECwJ2wmE","object":"line_item","amount":10000,"currency":"usd","description":"1 × Basic (at $100.00 / month)","discount_amounts":[],"discountable":true,"discounts":[],"invoice":"in_1RiqQeGaTdPW19fuzNpicZSK","livemode":false,"metadata":{},"parent":{"invoice_item_details":null,"subscription_item_details":{"invoice_item":null,"proration":false,"proration_details":{"credited_items":null},"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX","subscription_item":"si_Se8ik7f8BdnGnj"},"type":"subscription_item_details"},"period":{"end":1754716822,"start":1752038422},"pretax_credit_amounts":[],"pricing":{"price_details":{"price":"price_1Rh6mcGaTdPW19fu8X51Tv4q","product":"prod_ScLTE4uLHsU71I"},"type":"price_details","unit_amount_decimal":"10000"},"quantity":1,"taxes":[]}],"has_more":false,"total_count":1,"url":"/v1/invoices/in_1RiqQeGaTdPW19fuzNpicZSK/lines"},"livemode":false,"metadata":{},"next_payment_attempt":null,"number":"OYWL7NRT-0035","on_behalf_of":null,"parent":{"quote_details":null,"subscription_details":{"metadata":{},"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX"},"type":"subscription_details"},"payment_settings":{"default_mandate":null,"payment_method_options":{"acss_debit":null,"bancontact":null,"card":{"request_three_d_secure":"automatic"},"customer_balance":null,"konbini":null,"sepa_debit":null,"us_bank_account":null},"payment_method_types":["card"]},"period_end":1752038422,"period_start":1752038422,"post_payment_credit_notes_amount":0,"pre_payment_credit_notes_amount":0,"receipt_number":null,"rendering":null,"shipping_cost":null,"shipping_details":null,"starting_balance":0,"statement_descriptor":null,"status":"paid","status_transitions":{"finalized_at":1752038422,"marked_uncollectible_at":null,"paid_at":1752038423,"voided_at":null},"subtotal":10000,"subtotal_excluding_tax":10000,"test_clock":null,"total":10000,"total_discount_amounts":[],"total_excluding_tax":10000,"total_pretax_credit_amounts":[],"total_taxes":[],"webhooks_delivered_at":null}
+[2025-07-09 05:20:25.909] ℹ️ Unhandled event type: invoice.paid
+[2025-07-09 05:20:25.910] ✅ Webhook processed successfully
+[2025-07-09 05:20:25.973] Incoming Webhook at 2025-07-09T05:20:25.972Z
+Headers: {"host":"localhost:6060","user-agent":"Stripe/1.0 (+https://stripe.com/docs/webhooks)","content-length":"5479","accept":"*/*; q=0.5, application/xml","cache-control":"no-cache","content-type":"application/json; charset=utf-8","stripe-signature":"t=1752038425,v1=e6e1eb540adf45533fb27cef44e5ed4c739be1f9853f1f02099e726681eb0deb,v0=c073c24f6b8ed3a57ea0961ab1ed12942d90d71f7a200442582e531ed3b4c456","accept-encoding":"gzip"}
+Raw Body: {
+  "id": "evt_1RiqQfGaTdPW19fu2zvGvMvi",
+  "object": "event",
+  "api_version": "2025-06-30.basil",
+  "created": 1752038424,
+  "data": {
+    "object": {
+      "id": "in_1RiqQeGaTdPW19fuzNpicZSK",
+      "object": "invoice",
+      "account_country": "US",
+      "account_name": "New business sandbox",
+      "account_tax_ids": null,
+      "amount_due": 10000,
+      "amount_overpaid": 0,
+      "amount_paid": 10000,
+      "amount_remaining": 0,
+      "amount_shipping": 0,
+      "application": null,
+      "attempt_count": 0,
+      "attempted": true,
+      "auto_advance": false,
+      "automatic_tax": {
+        "disabled_reason": null,
+        "enabled": false,
+        "liability": null,
+        "provider": null,
+        "status": null
+      },
+      "automatically_finalizes_at": null,
+      "billing_reason": "subscription_create",
+      "collection_method": "charge_automatically",
+      "created": 1752038422,
+      "currency": "usd",
+      "custom_fields": null,
+      "customer": "cus_ScLSnxFc0AVs6n",
+      "customer_address": null,
+      "customer_email": "devuser.sinjan@yopmail.com",
+      "customer_name": null,
+      "customer_phone": null,
+      "customer_shipping": null,
+      "customer_tax_exempt": "none",
+      "customer_tax_ids": [],
+      "default_payment_method": null,
+      "default_source": null,
+      "default_tax_rates": [],
+      "description": null,
+      "discounts": [],
+      "due_date": null,
+      "effective_at": 1752038422,
+      "ending_balance": 0,
+      "footer": null,
+      "from_invoice": null,
+      "hosted_invoice_url": "https://invoice.stripe.com/i/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5?s=ap",
+      "invoice_pdf": "https://pay.stripe.com/invoice/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5/pdf?s=ap",
+      "issuer": {
+        "type": "self"
+      },
+      "last_finalization_error": null,
+      "latest_revision": null,
+      "lines": {
+        "object": "list",
+        "data": [
+          {
+            "id": "il_1RiqQcGaTdPW19fuECwJ2wmE",
+            "object": "line_item",
+            "amount": 10000,
+            "currency": "usd",
+            "description": "1 × Basic (at $100.00 / month)",
+            "discount_amounts": [],
+            "discountable": true,
+            "discounts": [],
+            "invoice": "in_1RiqQeGaTdPW19fuzNpicZSK",
+            "livemode": false,
+            "metadata": {},
+            "parent": {
+              "invoice_item_details": null,
+              "subscription_item_details": {
+                "invoice_item": null,
+                "proration": false,
+                "proration_details": {
+                  "credited_items": null
+                },
+                "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX",
+                "subscription_item": "si_Se8ik7f8BdnGnj"
+              },
+              "type": "subscription_item_details"
+            },
+            "period": {
+              "end": 1754716822,
+              "start": 1752038422
+            },
+            "pretax_credit_amounts": [],
+            "pricing": {
+              "price_details": {
+                "price": "price_1Rh6mcGaTdPW19fu8X51Tv4q",
+                "product": "prod_ScLTE4uLHsU71I"
+              },
+              "type": "price_details",
+              "unit_amount_decimal": "10000"
+            },
+            "quantity": 1,
+            "taxes": []
+          }
+        ],
+        "has_more": false,
+        "total_count": 1,
+        "url": "/v1/invoices/in_1RiqQeGaTdPW19fuzNpicZSK/lines"
+      },
+      "livemode": false,
+      "metadata": {},
+      "next_payment_attempt": null,
+      "number": "OYWL7NRT-0035",
+      "on_behalf_of": null,
+      "parent": {
+        "quote_details": null,
+        "subscription_details": {
+          "metadata": {},
+          "subscription": "sub_1RiqQeGaTdPW19fu1zLQisjX"
+        },
+        "type": "subscription_details"
+      },
+      "payment_settings": {
+        "default_mandate": null,
+        "payment_method_options": {
+          "acss_debit": null,
+          "bancontact": null,
+          "card": {
+            "request_three_d_secure": "automatic"
+          },
+          "customer_balance": null,
+          "konbini": null,
+          "sepa_debit": null,
+          "us_bank_account": null
+        },
+        "payment_method_types": [
+          "card"
+        ]
+      },
+      "period_end": 1752038422,
+      "period_start": 1752038422,
+      "post_payment_credit_notes_amount": 0,
+      "pre_payment_credit_notes_amount": 0,
+      "receipt_number": null,
+      "rendering": null,
+      "shipping_cost": null,
+      "shipping_details": null,
+      "starting_balance": 0,
+      "statement_descriptor": null,
+      "status": "paid",
+      "status_transitions": {
+        "finalized_at": 1752038422,
+        "marked_uncollectible_at": null,
+        "paid_at": 1752038423,
+        "voided_at": null
+      },
+      "subtotal": 10000,
+      "subtotal_excluding_tax": 10000,
+      "test_clock": null,
+      "total": 10000,
+      "total_discount_amounts": [],
+      "total_excluding_tax": 10000,
+      "total_pretax_credit_amounts": [],
+      "total_taxes": [],
+      "webhooks_delivered_at": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 2,
+  "request": {
+    "id": null,
+    "idempotency_key": "6019ae5b-82df-4441-98da-7b06b1e8ef97"
+  },
+  "type": "invoice.payment_succeeded"
+}
+[2025-07-09 05:20:25.977] ✅ Verified Event Type: invoice.payment_succeeded
+Payload: {"id":"in_1RiqQeGaTdPW19fuzNpicZSK","object":"invoice","account_country":"US","account_name":"New business sandbox","account_tax_ids":null,"amount_due":10000,"amount_overpaid":0,"amount_paid":10000,"amount_remaining":0,"amount_shipping":0,"application":null,"attempt_count":0,"attempted":true,"auto_advance":false,"automatic_tax":{"disabled_reason":null,"enabled":false,"liability":null,"provider":null,"status":null},"automatically_finalizes_at":null,"billing_reason":"subscription_create","collection_method":"charge_automatically","created":1752038422,"currency":"usd","custom_fields":null,"customer":"cus_ScLSnxFc0AVs6n","customer_address":null,"customer_email":"devuser.sinjan@yopmail.com","customer_name":null,"customer_phone":null,"customer_shipping":null,"customer_tax_exempt":"none","customer_tax_ids":[],"default_payment_method":null,"default_source":null,"default_tax_rates":[],"description":null,"discounts":[],"due_date":null,"effective_at":1752038422,"ending_balance":0,"footer":null,"from_invoice":null,"hosted_invoice_url":"https://invoice.stripe.com/i/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5?s=ap","invoice_pdf":"https://pay.stripe.com/invoice/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5/pdf?s=ap","issuer":{"type":"self"},"last_finalization_error":null,"latest_revision":null,"lines":{"object":"list","data":[{"id":"il_1RiqQcGaTdPW19fuECwJ2wmE","object":"line_item","amount":10000,"currency":"usd","description":"1 × Basic (at $100.00 / month)","discount_amounts":[],"discountable":true,"discounts":[],"invoice":"in_1RiqQeGaTdPW19fuzNpicZSK","livemode":false,"metadata":{},"parent":{"invoice_item_details":null,"subscription_item_details":{"invoice_item":null,"proration":false,"proration_details":{"credited_items":null},"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX","subscription_item":"si_Se8ik7f8BdnGnj"},"type":"subscription_item_details"},"period":{"end":1754716822,"start":1752038422},"pretax_credit_amounts":[],"pricing":{"price_details":{"price":"price_1Rh6mcGaTdPW19fu8X51Tv4q","product":"prod_ScLTE4uLHsU71I"},"type":"price_details","unit_amount_decimal":"10000"},"quantity":1,"taxes":[]}],"has_more":false,"total_count":1,"url":"/v1/invoices/in_1RiqQeGaTdPW19fuzNpicZSK/lines"},"livemode":false,"metadata":{},"next_payment_attempt":null,"number":"OYWL7NRT-0035","on_behalf_of":null,"parent":{"quote_details":null,"subscription_details":{"metadata":{},"subscription":"sub_1RiqQeGaTdPW19fu1zLQisjX"},"type":"subscription_details"},"payment_settings":{"default_mandate":null,"payment_method_options":{"acss_debit":null,"bancontact":null,"card":{"request_three_d_secure":"automatic"},"customer_balance":null,"konbini":null,"sepa_debit":null,"us_bank_account":null},"payment_method_types":["card"]},"period_end":1752038422,"period_start":1752038422,"post_payment_credit_notes_amount":0,"pre_payment_credit_notes_amount":0,"receipt_number":null,"rendering":null,"shipping_cost":null,"shipping_details":null,"starting_balance":0,"statement_descriptor":null,"status":"paid","status_transitions":{"finalized_at":1752038422,"marked_uncollectible_at":null,"paid_at":1752038423,"voided_at":null},"subtotal":10000,"subtotal_excluding_tax":10000,"test_clock":null,"total":10000,"total_discount_amounts":[],"total_excluding_tax":10000,"total_pretax_credit_amounts":[],"total_taxes":[],"webhooks_delivered_at":null}
+[2025-07-09 05:20:25.980] ✅ Invoice Paid. Sub: sub_1RiqQeGaTdPW19fu1zLQisjX, Customer: cus_ScLSnxFc0AVs6n
+[2025-07-09 05:20:25.981] 🧾 Price ID: price_1Rh6mcGaTdPW19fu8X51Tv4q, Product ID: prod_ScLTE4uLHsU71I, Amount: 10000
+[2025-07-09 05:20:25.982] 🗕 Start: Wed Jul 09 2025 10:50:22 GMT+0530 (India Standard Time), End: Sat Aug 09 2025 10:50:22 GMT+0530 (India Standard Time)
+[2025-07-09 05:20:26.231] 📂 Saving subscription data: {"user_id":54,"plan_id":1,"stripe_product_id":"prod_ScLTE4uLHsU71I","stripe_price_id":"price_1Rh6mcGaTdPW19fu8X51Tv4q","stripe_subscription_id":"sub_1RiqQeGaTdPW19fu1zLQisjX","stripe_invoice_id":"in_1RiqQeGaTdPW19fuzNpicZSK","total_amount":100,"start_date":"2025-07-09T05:20:22.000Z","end_date":"2025-08-09T05:20:22.000Z","stripe_invoice_url":"https://invoice.stripe.com/i/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5?s=ap","stripe_invoice_pdf":"https://pay.stripe.com/invoice/acct_1Rh3rfGaTdPW19fu/test_YWNjdF8xUmgzcmZHYVRkUFcxOWZ1LF9TZThpbkdHMzFOVnhMQW1XNUZiclpKckhlSXJVbDNQLDE0MjU3OTIyNQ0200HPa0Orj5/pdf?s=ap","status":"active","created_at":"2025-07-08 22:20:26"}
+[2025-07-09 05:20:26.840] ✅ Webhook processed successfully

@@ -1,0 +1,1506 @@
+Raw Text: 
+--- PAGE 1 ---
+
+--- PAGE 2 ---
+
+
+Unique transactions: 
+
+Final Parsed result: {
+  "bankName": "",
+  "beginningBalance": 0,
+  "endingBalance": 0,
+  "interestPaid": 0,
+  "dailyBalances": [],
+  "ownerData": {
+    "accountNumber": "",
+    "accountName": "",
+    "statementPeriod": ""
+  },
+  "transaction_count": 0,
+  "transactions": []
+}
+
+Raw Text: 
+--- PAGE 1 ---
+CHAS EQ December 30, 2023 through January 31, 2024
+> farses vivo . Account Number: 98765432100001
+Columbus, OH 43218 - 2051
+CUSTOMER SERVICE INFORMATION
+Service Center: 1-800-242-7838
+00131149 DRE 703 142 03224 NNNNNNNNNNN T 1 000000000 81 0000 Para Espanol. 1-888-622-4273
+Anurag Intemational Calls: 1-713-262-1879
+21, Harrison Street, Kolkata We accep! operator relay calls
+West Bengal, India
+700045
+CHECKING SUMMARY | 'OLTA Account
+INSTANCES AMOUNT
+Beginning Balance $104,310.13
+Deposits and Additions 4 268,189.00
+Checks Pald 16 -102,262.85
+Other Withdrawals 1 -597.40
+Ending Balance 27 $260,618.88
+Interest Paid This Period $597.40
+Interest Paid Year-to-Date $597.40
+Interest paid in 2023 for account | IEGzGEE vas $5.633.66.
+DEPOSITS AND ADDITIONS
+DATE DESCRIPTION AMOUNT
+01/17 Remote Online Deposit 3 $180,000.00
+01/23 Remote Online Deposit 3 74,571.80
+01/31 Clio Payments _ Clio Payme St-H504J1D6E4P7 CCD ID: 1800848596 3,000.00
+01/31 Interest Payment 597.40
+Total Deposits and Additions $268,169.00
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+1846 ~ 01/16 $9,200.00
+1847 A 01/17 7,500.00
+1648 ~ 01/17 7,500.00
+1849 01/18 10,000.00
+1851 ° A 01/18 7,000.00
+1852 A 01/25 7,457.04
+1853 A 01/28 6,614.04
+1854 A 01/28 8,614.04
+1855 A 01/29 6,614.04
+1658 * A 01/29 4,571.00
+1859 A 01/29 4,571.00
+Page 10of2
+
+--- PAGE 2 ---
+CHAS E oO December 30, 2023 through January 31, 2024
+Account Number: 98765432100001
+CHECKS PAID | (ontinued)
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+18680 A 01/29 5,814.00
+1662 * A 01/29 5,814.00
+1883 ~ 01/29 5,814.00
+1664 A 01/29 4,871.38
+1885 A 01/29 2,208.33
+Total Checks Paid $102,262.88
+If you see a description in the Checks Paid section, it means that we received only electronic information about the check,
+not the original or an image of the check. As a result, we're not able 1o return the check to you or show you an Image.
+* All of your recent checks may not be on this statement, either because they haven cleared yet or they were fisted on
+one of your previous statements.
+A An image of this check may be avaliable for you to view on Chase.com.
+OTHER WITHDRAWALS
+DATE DESCRIPTION AMOUNT
+01/31 Trust Interest Transfer $597.40
+Total Other Withdrawals $897.40
+DAILY ENDING BALANCE
+DATE AMOUNT
+01/16 $85,110.13
+01/17 280,110.13
+01/18 253,110.13
+01/23 327,681.73
+01/25 320,224.69
+01/26 306,958.61
+01/29 266,618.88
+01/31 269,618.88
+IN CASE OF ERRORS OR QUESTIONS ABOUT YOUR ELECTRONIC FUNDS TRANSFERS:
+Call us at 1-866-564-2282 or write us at the address on the front of this statement Immediately if you think your statement or receipt Is incomect or if
+you need more information about a transfer listed on the statement or receipt.
+For personal accounts only: We must hear from you no later than 60 days after we sent you the FIRST statement on which the problem or error
+appeared. Be prepared to give us the following information:
+. A escipnon of ih or the Fansactio about, and wh think it is t inf lion; and
+. n e n are , error or want move information;
+: A Jescriptio \ Of he emor or © ran you unsure u y you an
+We will inve: te int and will correct . If we tak than 10 business da 20 busi for
+cea) yo Sean hs Se i Sa ha yo wees Co ry Sos me akon
+us to complete our investigation.
+For business accounts, see your deposit account agreement or other applicable agreements that govem your account for details.
+IN CASE OF ERRORS OR QUESTIONS ABOUT NON-ELECTRONIC FUNDS TRANSFERS: Contact us Immediately if your statement is
+incorrect or H you need more information about any non-electronic funds transfers on this statement. For more details, see your deposit account
+agreement or other applicable agreements that govern your account.
+JPMorgan Chase Bank, N.A. Member FDIC
+Page 20( 2
+
+
+Unique transactions: [object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]
+
+Final Parsed result: {
+  "bankName": "JPMorgan Chase Bank",
+  "beginningBalance": 104310.13,
+  "endingBalance": 260618.88,
+  "interestPaid": 597.4,
+  "dailyBalances": [
+    {
+      "date": "2024-01-16",
+      "amount": 85110.13
+    },
+    {
+      "date": "2024-01-17",
+      "amount": 280110.13
+    },
+    {
+      "date": "2024-01-18",
+      "amount": 253110.13
+    },
+    {
+      "date": "2024-01-23",
+      "amount": 327681.73
+    },
+    {
+      "date": "2024-01-25",
+      "amount": 320224.69
+    },
+    {
+      "date": "2024-01-26",
+      "amount": 306958.61
+    },
+    {
+      "date": "2024-01-29",
+      "amount": 266618.88
+    },
+    {
+      "date": "2024-01-31",
+      "amount": 269618.88
+    }
+  ],
+  "ownerData": {
+    "accountNumber": "98765432100001",
+    "accountName": "",
+    "statementPeriod": {
+      "from": "2023-12-29",
+      "to": "2024-01-30",
+      "months": 2
+    }
+  },
+  "transaction_count": 17,
+  "transactions": [
+    {
+      "date": "2024-01-16",
+      "checkNumber": "1847",
+      "description": "Check payment",
+      "debit": 7500,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-16",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 180000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-16",
+      "description": "7,500.00 1648 ~ 01/17",
+      "debit": 0,
+      "credit": 7500,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-17",
+      "description": "10,000.00 1851 ° A 01/18",
+      "debit": 0,
+      "credit": 7000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-22",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 74571.8,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-24",
+      "checkNumber": "1852",
+      "description": "Check payment",
+      "debit": 7457.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1853",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1854",
+      "description": "Check payment",
+      "debit": 8614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1855",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1658",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1859",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "18680",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1662",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1664",
+      "description": "Check payment",
+      "debit": 4871.38,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1885",
+      "description": "Check payment",
+      "debit": 2208.33,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Clio Payments _ Clio Payme St-H504J1D6E4P7 CCD ID: 1800848596",
+      "debit": 0,
+      "credit": 3000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Interest Payment",
+      "debit": 0,
+      "credit": 597.4,
+      "balance": 0,
+      "type": "credit"
+    }
+  ]
+}
+
+Raw Text: 
+--- PAGE 1 ---
+CHAS EQ December 30, 2023 through January 31, 2024
+> farses vivo . Account Number: 98765432100001
+Columbus, OH 43218 - 2051
+CUSTOMER SERVICE INFORMATION
+Service Center: 1-800-242-7838
+00131149 DRE 703 142 03224 NNNNNNNNNNN T 1 000000000 81 0000 Para Espanol. 1-888-622-4273
+Anurag Intemational Calls: 1-713-262-1879
+21, Harrison Street, Kolkata We accep! operator relay calls
+West Bengal, India
+700045
+CHECKING SUMMARY | 'OLTA Account
+INSTANCES AMOUNT
+Beginning Balance $104,310.13
+Deposits and Additions 4 268,189.00
+Checks Pald 16 -102,262.85
+Other Withdrawals 1 -597.40
+Ending Balance 27 $260,618.88
+Interest Paid This Period $597.40
+Interest Paid Year-to-Date $597.40
+Interest paid in 2023 for account | IEGzGEE vas $5.633.66.
+DEPOSITS AND ADDITIONS
+DATE DESCRIPTION AMOUNT
+01/17 Remote Online Deposit 3 $180,000.00
+01/23 Remote Online Deposit 3 74,571.80
+01/31 Clio Payments _ Clio Payme St-H504J1D6E4P7 CCD ID: 1800848596 3,000.00
+01/31 Interest Payment 597.40
+Total Deposits and Additions $268,169.00
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+1846 ~ 01/16 $9,200.00
+1847 A 01/17 7,500.00
+1648 ~ 01/17 7,500.00
+1849 01/18 10,000.00
+1851 ° A 01/18 7,000.00
+1852 A 01/25 7,457.04
+1853 A 01/28 6,614.04
+1854 A 01/28 8,614.04
+1855 A 01/29 6,614.04
+1658 * A 01/29 4,571.00
+1859 A 01/29 4,571.00
+Page 10of2
+
+--- PAGE 2 ---
+CHAS E oO December 30, 2023 through January 31, 2024
+Account Number: 98765432100001
+CHECKS PAID | (ontinued)
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+18680 A 01/29 5,814.00
+1662 * A 01/29 5,814.00
+1883 ~ 01/29 5,814.00
+1664 A 01/29 4,871.38
+1885 A 01/29 2,208.33
+Total Checks Paid $102,262.88
+If you see a description in the Checks Paid section, it means that we received only electronic information about the check,
+not the original or an image of the check. As a result, we're not able 1o return the check to you or show you an Image.
+* All of your recent checks may not be on this statement, either because they haven cleared yet or they were fisted on
+one of your previous statements.
+A An image of this check may be avaliable for you to view on Chase.com.
+OTHER WITHDRAWALS
+DATE DESCRIPTION AMOUNT
+01/31 Trust Interest Transfer $597.40
+Total Other Withdrawals $897.40
+DAILY ENDING BALANCE
+DATE AMOUNT
+01/16 $85,110.13
+01/17 280,110.13
+01/18 253,110.13
+01/23 327,681.73
+01/25 320,224.69
+01/26 306,958.61
+01/29 266,618.88
+01/31 269,618.88
+IN CASE OF ERRORS OR QUESTIONS ABOUT YOUR ELECTRONIC FUNDS TRANSFERS:
+Call us at 1-866-564-2282 or write us at the address on the front of this statement Immediately if you think your statement or receipt Is incomect or if
+you need more information about a transfer listed on the statement or receipt.
+For personal accounts only: We must hear from you no later than 60 days after we sent you the FIRST statement on which the problem or error
+appeared. Be prepared to give us the following information:
+. A escipnon of ih or the Fansactio about, and wh think it is t inf lion; and
+. n e n are , error or want move information;
+: A Jescriptio \ Of he emor or © ran you unsure u y you an
+We will inve: te int and will correct . If we tak than 10 business da 20 busi for
+cea) yo Sean hs Se i Sa ha yo wees Co ry Sos me akon
+us to complete our investigation.
+For business accounts, see your deposit account agreement or other applicable agreements that govem your account for details.
+IN CASE OF ERRORS OR QUESTIONS ABOUT NON-ELECTRONIC FUNDS TRANSFERS: Contact us Immediately if your statement is
+incorrect or H you need more information about any non-electronic funds transfers on this statement. For more details, see your deposit account
+agreement or other applicable agreements that govern your account.
+JPMorgan Chase Bank, N.A. Member FDIC
+Page 20( 2
+
+
+Unique transactions: [object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]
+
+Final Parsed result: {
+  "bankName": "JPMorgan Chase Bank",
+  "beginningBalance": 104310.13,
+  "endingBalance": 260618.88,
+  "interestPaid": 597.4,
+  "dailyBalances": [
+    {
+      "date": "2024-01-16",
+      "amount": 85110.13
+    },
+    {
+      "date": "2024-01-17",
+      "amount": 280110.13
+    },
+    {
+      "date": "2024-01-18",
+      "amount": 253110.13
+    },
+    {
+      "date": "2024-01-23",
+      "amount": 327681.73
+    },
+    {
+      "date": "2024-01-25",
+      "amount": 320224.69
+    },
+    {
+      "date": "2024-01-26",
+      "amount": 306958.61
+    },
+    {
+      "date": "2024-01-29",
+      "amount": 266618.88
+    },
+    {
+      "date": "2024-01-31",
+      "amount": 269618.88
+    }
+  ],
+  "ownerData": {
+    "accountNumber": "98765432100001",
+    "accountName": "",
+    "statementPeriod": {
+      "from": "2023-12-29",
+      "to": "2024-01-30",
+      "months": 2
+    }
+  },
+  "transaction_count": 17,
+  "transactions": [
+    {
+      "date": "2024-01-16",
+      "checkNumber": "1847",
+      "description": "Check payment",
+      "debit": 7500,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-16",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 180000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-16",
+      "description": "7,500.00 1648 ~ 01/17",
+      "debit": 0,
+      "credit": 7500,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-17",
+      "description": "10,000.00 1851 ° A 01/18",
+      "debit": 0,
+      "credit": 7000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-22",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 74571.8,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-24",
+      "checkNumber": "1852",
+      "description": "Check payment",
+      "debit": 7457.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1853",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1854",
+      "description": "Check payment",
+      "debit": 8614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1855",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1658",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1859",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "18680",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1662",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1664",
+      "description": "Check payment",
+      "debit": 4871.38,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1885",
+      "description": "Check payment",
+      "debit": 2208.33,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Clio Payments _ Clio Payme St-H504J1D6E4P7 CCD ID: 1800848596",
+      "debit": 0,
+      "credit": 3000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Interest Payment",
+      "debit": 0,
+      "credit": 597.4,
+      "balance": 0,
+      "type": "credit"
+    }
+  ]
+}
+
+Raw Text: 
+--- PAGE 1 ---
+CHAS EQ December 30, 2023 through January 31, 2024
+> farses vivo . Account Number: 98765432100001
+Columbus, OH 43218 - 2051
+CUSTOMER SERVICE INFORMATION
+Service Center: 1-800-242-7838
+00131149 DRE 703 142 03224 NNNNNNNNNNN T 1 000000000 81 0000 Para Espanol. 1-888-622-4273
+Anurag Intemational Calls: 1-713-262-1879
+21, Harrison Street, Kolkata We accep! operator relay calls
+West Bengal, India
+700045
+CHECKING SUMMARY | 'OLTA Account
+INSTANCES AMOUNT
+Beginning Balance $104,310.13
+Deposits and Additions 4 268,189.00
+Checks Pald 16 -102,262.85
+Other Withdrawals 1 -597.40
+Ending Balance 27 $260,618.88
+Interest Paid This Period $597.40
+Interest Paid Year-to-Date $597.40
+Interest paid in 2023 for account | IEGzGEE vas $5.633.66.
+DEPOSITS AND ADDITIONS
+DATE DESCRIPTION AMOUNT
+01/17 Remote Online Deposit 3 $180,000.00
+01/23 Remote Online Deposit 3 74,571.80
+01/31 Clio Payments _ Clio Payme St-H504J1D6E4P7 CCD ID: 1800848596 3,000.00
+01/31 Interest Payment 597.40
+Total Deposits and Additions $268,169.00
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+1846 ~ 01/16 $9,200.00
+1847 A 01/17 7,500.00
+1648 ~ 01/17 7,500.00
+1849 01/18 10,000.00
+1851 ° A 01/18 7,000.00
+1852 A 01/25 7,457.04
+1853 A 01/28 6,614.04
+1854 A 01/28 8,614.04
+1855 A 01/29 6,614.04
+1658 * A 01/29 4,571.00
+1859 A 01/29 4,571.00
+Page 10of2
+
+--- PAGE 2 ---
+CHAS E oO December 30, 2023 through January 31, 2024
+Account Number: 98765432100001
+CHECKS PAID | (ontinued)
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+18680 A 01/29 5,814.00
+1662 * A 01/29 5,814.00
+1883 ~ 01/29 5,814.00
+1664 A 01/29 4,871.38
+1885 A 01/29 2,208.33
+Total Checks Paid $102,262.88
+If you see a description in the Checks Paid section, it means that we received only electronic information about the check,
+not the original or an image of the check. As a result, we're not able 1o return the check to you or show you an Image.
+* All of your recent checks may not be on this statement, either because they haven cleared yet or they were fisted on
+one of your previous statements.
+A An image of this check may be avaliable for you to view on Chase.com.
+OTHER WITHDRAWALS
+DATE DESCRIPTION AMOUNT
+01/31 Trust Interest Transfer $597.40
+Total Other Withdrawals $897.40
+DAILY ENDING BALANCE
+DATE AMOUNT
+01/16 $85,110.13
+01/17 280,110.13
+01/18 253,110.13
+01/23 327,681.73
+01/25 320,224.69
+01/26 306,958.61
+01/29 266,618.88
+01/31 269,618.88
+IN CASE OF ERRORS OR QUESTIONS ABOUT YOUR ELECTRONIC FUNDS TRANSFERS:
+Call us at 1-866-564-2282 or write us at the address on the front of this statement Immediately if you think your statement or receipt Is incomect or if
+you need more information about a transfer listed on the statement or receipt.
+For personal accounts only: We must hear from you no later than 60 days after we sent you the FIRST statement on which the problem or error
+appeared. Be prepared to give us the following information:
+. A escipnon of ih or the Fansactio about, and wh think it is t inf lion; and
+. n e n are , error or want move information;
+: A Jescriptio \ Of he emor or © ran you unsure u y you an
+We will inve: te int and will correct . If we tak than 10 business da 20 busi for
+cea) yo Sean hs Se i Sa ha yo wees Co ry Sos me akon
+us to complete our investigation.
+For business accounts, see your deposit account agreement or other applicable agreements that govem your account for details.
+IN CASE OF ERRORS OR QUESTIONS ABOUT NON-ELECTRONIC FUNDS TRANSFERS: Contact us Immediately if your statement is
+incorrect or H you need more information about any non-electronic funds transfers on this statement. For more details, see your deposit account
+agreement or other applicable agreements that govern your account.
+JPMorgan Chase Bank, N.A. Member FDIC
+Page 20( 2
+
+
+Unique transactions: [object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]
+
+Final Parsed result: {
+  "bankName": "JPMorgan Chase Bank",
+  "beginningBalance": 104310.13,
+  "endingBalance": 260618.88,
+  "interestPaid": 597.4,
+  "dailyBalances": [
+    {
+      "date": "2024-01-16",
+      "amount": 85110.13
+    },
+    {
+      "date": "2024-01-17",
+      "amount": 280110.13
+    },
+    {
+      "date": "2024-01-18",
+      "amount": 253110.13
+    },
+    {
+      "date": "2024-01-23",
+      "amount": 327681.73
+    },
+    {
+      "date": "2024-01-25",
+      "amount": 320224.69
+    },
+    {
+      "date": "2024-01-26",
+      "amount": 306958.61
+    },
+    {
+      "date": "2024-01-29",
+      "amount": 266618.88
+    },
+    {
+      "date": "2024-01-31",
+      "amount": 269618.88
+    }
+  ],
+  "ownerData": {
+    "accountNumber": "98765432100001",
+    "accountName": "",
+    "statementPeriod": {
+      "from": "2023-12-29",
+      "to": "2024-01-30",
+      "months": 2
+    }
+  },
+  "transaction_count": 17,
+  "transactions": [
+    {
+      "date": "2024-01-16",
+      "checkNumber": "1847",
+      "description": "Check payment",
+      "debit": 7500,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-16",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 180000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-16",
+      "description": "7,500.00 1648 ~ 01/17",
+      "debit": 0,
+      "credit": 7500,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-17",
+      "description": "10,000.00 1851 ° A 01/18",
+      "debit": 0,
+      "credit": 7000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-22",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 74571.8,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-24",
+      "checkNumber": "1852",
+      "description": "Check payment",
+      "debit": 7457.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1853",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1854",
+      "description": "Check payment",
+      "debit": 8614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1855",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1658",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1859",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "18680",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1662",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1664",
+      "description": "Check payment",
+      "debit": 4871.38,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1885",
+      "description": "Check payment",
+      "debit": 2208.33,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Clio Payments _ Clio Payme St-H504J1D6E4P7 CCD ID: 1800848596",
+      "debit": 0,
+      "credit": 3000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Interest Payment",
+      "debit": 0,
+      "credit": 597.4,
+      "balance": 0,
+      "type": "credit"
+    }
+  ]
+}
+
+Raw Text: 
+--- PAGE 1 ---
+CHAS EQ December 30, 2023 through January 31, 2024
+> farses vivo . Account Number: 98765432100001
+Columbus, OH 43218 - 2051
+CUSTOMER SERVICE INFORMATION
+Service Center: 1-800-242-7838
+00131149 DRE 703 142 03224 NNNNNNNNNNN T 1 000000000 81 0000 Para Espanol. 1-888-622-4273
+Anurag Intemational Calls: 1-713-262-1879
+21, Harrison Street, Kolkata We accep! operator relay calls
+West Bengal, India
+700045
+CHECKING SUMMARY | 'OLTA Account
+INSTANCES AMOUNT
+Beginning Balance $104,310.13
+Deposits and Additions 4 268,189.00
+Checks Pald 16 -102,262.85
+Other Withdrawals 1 -597.40
+Ending Balance 27 $260,618.88
+Interest Paid This Period $597.40
+Interest Paid Year-to-Date $597.40
+Interest paid in 2023 for account | IEGzGEE vas $5.633.66.
+DEPOSITS AND ADDITIONS
+DATE DESCRIPTION AMOUNT
+01/17 Remote Online Deposit 3 $180,000.00
+01/23 Remote Online Deposit 3 74,571.80
+01/31 Clio Payments _ Clio Payme St-H504J1D6E4P7 CCD ID: 1800848596 3,000.00
+01/31 Interest Payment 597.40
+Total Deposits and Additions $268,169.00
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+1846 ~ 01/16 $9,200.00
+1847 A 01/17 7,500.00
+1648 ~ 01/17 7,500.00
+1849 01/18 10,000.00
+1851 ° A 01/18 7,000.00
+1852 A 01/25 7,457.04
+1853 A 01/28 6,614.04
+1854 A 01/28 8,614.04
+1855 A 01/29 6,614.04
+1658 * A 01/29 4,571.00
+1859 A 01/29 4,571.00
+Page 10of2
+
+--- PAGE 2 ---
+CHAS E oO December 30, 2023 through January 31, 2024
+Account Number: 98765432100001
+CHECKS PAID | (ontinued)
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+18680 A 01/29 5,814.00
+1662 * A 01/29 5,814.00
+1883 ~ 01/29 5,814.00
+1664 A 01/29 4,871.38
+1885 A 01/29 2,208.33
+Total Checks Paid $102,262.88
+If you see a description in the Checks Paid section, it means that we received only electronic information about the check,
+not the original or an image of the check. As a result, we're not able 1o return the check to you or show you an Image.
+* All of your recent checks may not be on this statement, either because they haven cleared yet or they were fisted on
+one of your previous statements.
+A An image of this check may be avaliable for you to view on Chase.com.
+OTHER WITHDRAWALS
+DATE DESCRIPTION AMOUNT
+01/31 Trust Interest Transfer $597.40
+Total Other Withdrawals $897.40
+DAILY ENDING BALANCE
+DATE AMOUNT
+01/16 $85,110.13
+01/17 280,110.13
+01/18 253,110.13
+01/23 327,681.73
+01/25 320,224.69
+01/26 306,958.61
+01/29 266,618.88
+01/31 269,618.88
+IN CASE OF ERRORS OR QUESTIONS ABOUT YOUR ELECTRONIC FUNDS TRANSFERS:
+Call us at 1-866-564-2282 or write us at the address on the front of this statement Immediately if you think your statement or receipt Is incomect or if
+you need more information about a transfer listed on the statement or receipt.
+For personal accounts only: We must hear from you no later than 60 days after we sent you the FIRST statement on which the problem or error
+appeared. Be prepared to give us the following information:
+. A escipnon of ih or the Fansactio about, and wh think it is t inf lion; and
+. n e n are , error or want move information;
+: A Jescriptio \ Of he emor or © ran you unsure u y you an
+We will inve: te int and will correct . If we tak than 10 business da 20 busi for
+cea) yo Sean hs Se i Sa ha yo wees Co ry Sos me akon
+us to complete our investigation.
+For business accounts, see your deposit account agreement or other applicable agreements that govem your account for details.
+IN CASE OF ERRORS OR QUESTIONS ABOUT NON-ELECTRONIC FUNDS TRANSFERS: Contact us Immediately if your statement is
+incorrect or H you need more information about any non-electronic funds transfers on this statement. For more details, see your deposit account
+agreement or other applicable agreements that govern your account.
+JPMorgan Chase Bank, N.A. Member FDIC
+Page 20( 2
+
+
+Unique transactions: [object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]
+
+Final Parsed result: {
+  "bankName": "JPMorgan Chase Bank",
+  "beginningBalance": 104310.13,
+  "endingBalance": 260618.88,
+  "interestPaid": 597.4,
+  "dailyBalances": [
+    {
+      "date": "2024-01-16",
+      "amount": 85110.13
+    },
+    {
+      "date": "2024-01-17",
+      "amount": 280110.13
+    },
+    {
+      "date": "2024-01-18",
+      "amount": 253110.13
+    },
+    {
+      "date": "2024-01-23",
+      "amount": 327681.73
+    },
+    {
+      "date": "2024-01-25",
+      "amount": 320224.69
+    },
+    {
+      "date": "2024-01-26",
+      "amount": 306958.61
+    },
+    {
+      "date": "2024-01-29",
+      "amount": 266618.88
+    },
+    {
+      "date": "2024-01-31",
+      "amount": 269618.88
+    }
+  ],
+  "ownerData": {
+    "accountNumber": "98765432100001",
+    "accountName": "",
+    "statementPeriod": {
+      "from": "2023-12-29",
+      "to": "2024-01-30",
+      "months": 2
+    }
+  },
+  "transaction_count": 17,
+  "transactions": [
+    {
+      "date": "2024-01-16",
+      "checkNumber": "1847",
+      "description": "Check payment",
+      "debit": 7500,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-16",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 180000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-16",
+      "description": "7,500.00 1648 ~ 01/17",
+      "debit": 0,
+      "credit": 7500,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-17",
+      "description": "10,000.00 1851 ° A 01/18",
+      "debit": 0,
+      "credit": 7000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-22",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 74571.8,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-24",
+      "checkNumber": "1852",
+      "description": "Check payment",
+      "debit": 7457.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1853",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1854",
+      "description": "Check payment",
+      "debit": 8614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1855",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1658",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1859",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "18680",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1662",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1664",
+      "description": "Check payment",
+      "debit": 4871.38,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1885",
+      "description": "Check payment",
+      "debit": 2208.33,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Clio Payments _ Clio Payme St-H504J1D6E4P7 CCD ID: 1800848596",
+      "debit": 0,
+      "credit": 3000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Interest Payment",
+      "debit": 0,
+      "credit": 597.4,
+      "balance": 0,
+      "type": "credit"
+    }
+  ]
+}
+
+Raw Text: 
+--- PAGE 1 ---
+CHAS E 0 December 30, 2023 through January 31, 2024
+pO aaa Bank, NA. Account Number: 98765432100001
+Columbus, OH 43218 - 2051
+CUSTOMER SERVICE INFORMATION
+Web site: Chase.com
+Service Center: 1-800-242-7338
+00131149 DRE 703 142 03224 NNNNNNNNNNN T 1 000000000 61 0000 Para Espanol. 1-888-622-4273
+Anurag International Calls: 1-713-262-1679
+21, Harrison Street, Kolkata We accept operator relay calls
+West Bengal, India
+700045
+CHECKING SUMMARY | 'O-TAAecot ~~
+INSTANCES AMOUNT
+Beginning Balance $104,310.18
+Deposits and Additions 4 268,169.00
+Checks Paid 16 -102,262.85
+Other Withdrawals 1 -597.40
+Ending Balance 21 $260,618.88
+Interest Paid This Period $597.40
+interest Paid Year-to-Date $597.40
+Interest paid in 2023 for account [EEG vs $5,633.66.
+[DEPOSITS AND ADDITIONS] AND ADDITIONS
+DATE DESCRIPTION AMOUNT
+01/17 Remote Online Deposit 3 $190,000.00
+01/28 Remote Online Deposit 3 74,571.60
+01/31 Clio Payments Clio Payme St-H504J1D6E4P7 CCD ID: 1800948598 3,000.00
+01/31 Interest Payment 597.40
+Total Deposits and Additions $268,169.00
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+1846 A 01/16 $9,200.00
+1847 A 01/17 7,500.00
+1848 A 01/17 7,500.00
+1849 A 01/16 10,000.00
+16561 "A 01/18 7,000.00
+1862 A 01/25 7,457.04
+1863 A 01/28 6,614.04
+1854 » 01/26 6,614.04
+1855 A 01/29 6,614.04
+1658 * A 01/29 4,571.00
+1869 A 01/29 4,571.00
+Page 10of 2
+
+--- PAGE 2 ---
+CHAS E oO December 30, 2023 through January 31, 2024
+Account Number:  98765432100001
+[CHECKS PAID | ered)
+DATE
+CHECK NO. DESCRIPTION PAID AMOUNT
+1660 ~ 01/29 5,814.00
+1662 * A 01/29 5,814.00
+1863 ~ 01/29 5,814.00
+1864 A 01/29 4,971.38
+1665 A 01/28 2,208.33
+Total Checks Paid $102,262.85
+If you see a description in the Checks Paid section, it means that we received only electronic information about the check,
+not the original or an image of the check. As a result, we're not able 10 return the chack to you or show you an Image.
+* All of your recent checks may not be on this statement, either because they haven't cleared yet or they were listed on
+one of your previous statements.
+A An image of this check may be available for you to view on Chase.com.
+OTHER WITHDRAWALS
+DATE DESCRIPTION AMOUNT
+01/31  Trusl Interest Transfer $587.40
+ee ee ————————————————————————————————————— —————————— eee eeeeee————eeeeeeeee ee
+Total Other Withdrawals $597.40
+DAILY ENDING BALANCE
+DATE AMOUNT
+0116 $85,110.13
+i117 260,110.13
+01/18 253,110.18
+01/23 527,681.73
+01/25 320,224.89
+01/26 306,996.61
+01/29 266,618.88
+01/31 269,618.88
+IN CASE OF ERRORS OR QUESTIONS ABOUT YOUR ELECTRONIC FUNDS TRANSFERS:
+Call us at 1-866-564-2262 or write us at the address on the front of this statemant immediately if you think your statement or receipt is incorrect or if
+you need more information about a transfer listed on the statement or recelpt. ‘
+For personal accounts only: We must hear from you na later than 60 days after we sent you the FIRST statement on which the problem or error
+appeared. Be prepared to give us the following information:
+* Your name and account number;
+® A description of the error or the transaction you are unsure about, and why you think it is an error or want more information; and
+. The amount of the suspected error.
+We will investigate your complaint and will correct any error promptly. If we take more than 10 business days (or 20 business days for new
+accounts) to do this, we will credit your account for the amount you think is in error so that you will have use of the money during the tims it takes
+us to complete our Investigation.
+For business accounts, see your deposit account agreement or other applicable agreements that govern your account for details.
+IN CASE OF ERRORS OR QUESTIONS ABOUT NON-ELECTRONIC FUNDS TRANSFERS: Contact us Immediately if your statement is
+incorrect or if you need more information about any non-electronic funds transfers on this statement. For more details, see your deposit account
+agreement or other applicable agreements that govern your account.
+JPMorgan Chase Bank, N.A. Member FDIC
+Page 2ot 2
+
+
+Unique transactions: [object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]
+
+Final Parsed result: {
+  "bankName": "pO aaa Bank",
+  "beginningBalance": 104310.18,
+  "endingBalance": 260618.88,
+  "interestPaid": 597.4,
+  "dailyBalances": [
+    {
+      "date": "2024-01-18",
+      "amount": 253110.18
+    },
+    {
+      "date": "2024-01-23",
+      "amount": 527681.73
+    },
+    {
+      "date": "2024-01-25",
+      "amount": 320224.89
+    },
+    {
+      "date": "2024-01-26",
+      "amount": 306996.61
+    },
+    {
+      "date": "2024-01-29",
+      "amount": 266618.88
+    },
+    {
+      "date": "2024-01-31",
+      "amount": 269618.88
+    }
+  ],
+  "ownerData": {
+    "accountNumber": "98765432100001",
+    "accountName": "Anurag",
+    "statementPeriod": {
+      "from": "2023-12-29",
+      "to": "2024-01-30",
+      "months": 2
+    }
+  },
+  "transaction_count": 18,
+  "transactions": [
+    {
+      "date": "2024-01-15",
+      "checkNumber": "1846",
+      "description": "Check payment",
+      "debit": 9200,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-15",
+      "checkNumber": "1849",
+      "description": "Check payment",
+      "debit": 10000,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-15",
+      "description": "10,000.00 16561 \"A 01/18",
+      "debit": 0,
+      "credit": 7000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-16",
+      "checkNumber": "1847",
+      "description": "Check payment",
+      "debit": 7500,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-16",
+      "checkNumber": "1848",
+      "description": "Check payment",
+      "debit": 7500,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-16",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 190000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-24",
+      "checkNumber": "1862",
+      "description": "Check payment",
+      "debit": 7457.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1863",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "checkNumber": "1665",
+      "description": "Check payment",
+      "debit": 2208.33,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-27",
+      "description": "Remote Online Deposit 3",
+      "debit": 0,
+      "credit": 74571.6,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1855",
+      "description": "Check payment",
+      "debit": 6614.04,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1658",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1869",
+      "description": "Check payment",
+      "debit": 4571,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1662",
+      "description": "Check payment",
+      "debit": 5814,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-28",
+      "checkNumber": "1864",
+      "description": "Check payment",
+      "debit": 4971.38,
+      "credit": 0,
+      "balance": 0,
+      "type": "debit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Clio Payments Clio Payme St-H504J1D6E4P7 CCD ID: 1800948598",
+      "debit": 0,
+      "credit": 3000,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Interest Payment",
+      "debit": 0,
+      "credit": 597.4,
+      "balance": 0,
+      "type": "credit"
+    },
+    {
+      "date": "2024-01-30",
+      "description": "Trusl Interest Transfer",
+      "debit": 0,
+      "credit": 587.4,
+      "balance": 0,
+      "type": "credit"
+    }
+  ]
+}
+

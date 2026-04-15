@@ -1,0 +1,3224 @@
+{
+	"info": {
+		"_postman_id": "10bfe0b7-c4ce-4cc1-ac29-7fa82d6196cb",
+		"name": "Trust Account Reconciliation",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24503405"
+	},
+	"item": [
+		{
+			"name": "User",
+			"item": [
+				{
+					"name": "Auth",
+					"item": [
+						{
+							"name": "login",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\":\"demo2.trust@yopmail.com\",\r\n    \"password\": \"123456\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/login",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"login"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "ForgotPassword",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"email\": \"yesitlabs.satyaprakash@gmail.com\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/forgot-password",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"forgot-password"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "VerifyOtp",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"email\": \"yesitlabs.naveen@gmail.com\",\r\n  \"otp\": \"7214\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/verify-otp",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"verify-otp"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Reset-Password",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"email\":\"yesitlabs.naveen@gmail.com\",\r\n  \"newPassword\": \"123456\",\r\n  \"confirmPassword\": \"123456\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/reset-password",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"reset-password"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "signup",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"email\": \"demo2.trust@yopmail.com\",\r\n  \"phone\": \"1234567890\",\r\n  \"password\": \"123456\",\r\n  \"confirmPassword\": \"123456\",\r\n  \"agreeToTerms\": true\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/signup",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"signup"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Track user permission update",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/check-user-permission-update",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"check-user-permission-update"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete account",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/delete-account",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"delete-account"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Journals",
+					"item": [
+						{
+							"name": "GetAllBanks",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"yesitlabs.satyaprakash@gmail.com\",\r\n    \"password\": \"123456\",\r\n    \"phone\": \"7894567894\"\r\n}\r\n"
+								},
+								"url": {
+									"raw": "{{stage}}/user/get-all-banks",
+									"host": [
+										"{{stage}}"
+									],
+									"path": [
+										"user",
+										"get-all-banks"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "addJournalEntry",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"client_id\": 1,\r\n    \"date\": \"2024-01-31\",\r\n    \"payee_name\": \"Expert Law Firm\",\r\n    \"transaction_method\": \"Check\",   // Check, Electronic Transfer\r\n    \"cheque_number\": \"1001\",\r\n    \"purpose\": \"Firm fee for Dr. Tran - Jan 2024\",\r\n    \"transaction_type\": \"disbursement\", // disbursement, deposit\r\n    \"amount\": 2200.00,\r\n    \"notes\": \"\",\r\n    \"ledger_client_name\": \"Dr. Linh Tran\",\r\n    \"matter_id\": null\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin/add-journal-entry",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"add-journal-entry"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "getJournalEntry",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"bank_name\": \"Teach bank pvt. ltd\",\r\n    \"account_number\": \"778901000056341009\",\r\n    \"account_name\": \"William Jhonson\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{stage}}/admin/get-journal-entries",
+									"host": [
+										"{{stage}}"
+									],
+									"path": [
+										"admin",
+										"get-journal-entries"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "getJournalEntry",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n    \"bank_name\":\"JPMorgan Chase Bank\", \r\n    \"account_number\":\"778901000056341009\",\r\n    \"account_name\":\"\"\r\n}\r\n\r\n\r\n\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "http://localhost:6060/api/admin/get-journal-entries",
+											"protocol": "http",
+											"host": [
+												"localhost"
+											],
+											"port": "6060",
+											"path": [
+												"api",
+												"admin",
+												"get-journal-entries"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "X-Powered-By",
+											"value": "Express"
+										},
+										{
+											"key": "Access-Control-Allow-Origin",
+											"value": "*"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json; charset=utf-8"
+										},
+										{
+											"key": "Content-Length",
+											"value": "395"
+										},
+										{
+											"key": "ETag",
+											"value": "W/\"18b-pDUkchplX4ZoXw7klJYk3As9jPo\""
+										},
+										{
+											"key": "Date",
+											"value": "Fri, 06 Jun 2025 10:48:13 GMT"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=5"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"status\": 200,\n    \"success\": true,\n    \"message\": \"No Journal Entries found\",\n    \"data\": {\n        \"client\": {\n            \"clientId\": 1,\n            \"firm_name\": null,\n            \"bank_name\": \"JPMorgan Chase Bank\",\n            \"account_name\": \"\",\n            \"account_number\": \"778901000056341009\",\n            \"month\": null,\n            \"year\": null,\n            \"account_open_date\": \"1970-01-01\",\n            \"account_close_date\": null,\n            \"created_at\": \"2025-06-05T08:45:30.000Z\",\n            \"updated_at\": \"2025-06-05T08:45:30.000Z\",\n            \"adminId\": 53,\n            \"userId\": 54\n        }\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Ledgers",
+					"item": [
+						{
+							"name": "allClients",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{stage}}/user/all-ledger-client",
+									"host": [
+										"{{stage}}"
+									],
+									"path": [
+										"user",
+										"all-ledger-client"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "individualLedger",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "q",
+										"value": "",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"client_id\": 3\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{stage}}/user/individual-ledgers",
+									"host": [
+										"{{stage}}"
+									],
+									"path": [
+										"user",
+										"individual-ledgers"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Bank Charges Ledgers",
+					"item": [
+						{
+							"name": "get All firms",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"notes\":\"ABC Added\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/get-bank-ledger-firms",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-bank-ledger-firms"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "getClientByFirms",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"firm_name\":\"Test Firm\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/get-clients-by-firm",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"get-clients-by-firm"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "getBankLedger",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"client_id\": 1,\r\n    \"purpose\": \"\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/get-all-bank-ledger",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-all-bank-ledger"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Outstanding Deposite",
+					"item": [
+						{
+							"name": "outstandingDeposite",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/outstanding-deposits",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"outstanding-deposits"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Outstanding Disbursement",
+					"item": [
+						{
+							"name": "outstandingDisbursement",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/outstanding-disbursement",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"outstanding-disbursement"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "All Client",
+					"item": [
+						{
+							"name": "getClient",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/get-all-clients",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-all-clients"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "addClient",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"client_name\": \"Dr. Linh Tran\",\r\n    \"fee_type\": \"Monthly\",\r\n    \"case_summary\": \"\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/create-client",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"create-client"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Ledger Summary",
+					"item": [
+						{
+							"name": "allClientLedgerSummary",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "q",
+										"value": "",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"client_name\": \"Expert Law Firm IOLTA\",\r\n    \"month\": 1,\r\n    \"year\": 2024,\r\n    \"case_status\": \"\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/client-ledger-summary",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"client-ledger-summary"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Bank Statement",
+					"item": [
+						{
+							"name": "Upload Bank Satement",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "statement",
+											"type": "file",
+											"src": "/E:/YES IT LABS/Projects/Trust Account Reconciliation/IOLTA-SAMPLE-STATEMENT-EDITED.pdf"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/bank-statement/upload",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"bank-statement",
+										"upload"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Parsed data",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "formdata",
+											"formdata": [
+												{
+													"key": "statement",
+													"type": "file",
+													"src": "/E:/YES IT LABS/Projects/Trust Account Reconciliation/IOLTA-SAMPLE-STATEMENT-EDITED.pdf"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{baseUrl}}/user/bank-statement/upload",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"bank-statement",
+												"upload"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "X-Powered-By",
+											"value": "Express"
+										},
+										{
+											"key": "Access-Control-Allow-Origin",
+											"value": "*"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json; charset=utf-8"
+										},
+										{
+											"key": "Content-Length",
+											"value": "3034"
+										},
+										{
+											"key": "ETag",
+											"value": "W/\"bda-sbo2Opz8tHLsyDLFYBt8c2yF4hg\""
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 04 Jun 2025 07:00:05 GMT"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=5"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"ownerData\": {\n        \"accountNumber\": \"778901000056341009\",\n        \"accountName\": \"\",\n        \"statementPeriod\": {\n            \"from\": \"2023-12-29\",\n            \"to\": \"2024-01-30\",\n            \"months\": 2\n        }\n    },\n    \"transaction_count\": 24,\n    \"transactions\": [\n        {\n            \"date\": \"2024-01-16\",\n            \"description\": \"Remote Online Deposit 3\",\n            \"debit\": 0,\n            \"credit\": 190000,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-22\",\n            \"description\": \"Remote Online Deposit 3\",\n            \"debit\": 0,\n            \"credit\": 74571.6,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-30\",\n            \"description\": \"Clio Payments Clio Payme St-H5O4J1D8E4P7 CCD ID: 1800948598\",\n            \"debit\": 0,\n            \"credit\": 3000,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-30\",\n            \"description\": \"Interest Payment\",\n            \"debit\": 0,\n            \"credit\": 597.4,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-16\",\n            \"description\": \"1648 A\",\n            \"debit\": 0,\n            \"credit\": 7500,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-15\",\n            \"description\": \"16561 *A\",\n            \"debit\": 0,\n            \"credit\": 7000,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-24\",\n            \"description\": \"16563 A\",\n            \"debit\": 0,\n            \"credit\": 6614.04,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-25\",\n            \"description\": \"1856 A\",\n            \"debit\": 0,\n            \"credit\": 6614.04,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"description\": \"1869 A\",\n            \"debit\": 0,\n            \"credit\": 4571,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-15\",\n            \"checkNumber\": \"1846\",\n            \"description\": \"Check payment\",\n            \"debit\": 9200,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-16\",\n            \"checkNumber\": \"1847\",\n            \"description\": \"Check payment\",\n            \"debit\": 7500,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-16\",\n            \"checkNumber\": \"1648\",\n            \"description\": \"Check payment\",\n            \"debit\": 7500,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-15\",\n            \"checkNumber\": \"1849\",\n            \"description\": \"Check payment\",\n            \"debit\": 10000,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-17\",\n            \"checkNumber\": \"16561\",\n            \"description\": \"Check payment\",\n            \"debit\": 7000,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-24\",\n            \"checkNumber\": \"1862\",\n            \"description\": \"Check payment\",\n            \"debit\": 7457.04,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-25\",\n            \"checkNumber\": \"16563\",\n            \"description\": \"Check payment\",\n            \"debit\": 6614.04,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-25\",\n            \"checkNumber\": \"1654\",\n            \"description\": \"Check payment\",\n            \"debit\": 6614.04,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1856\",\n            \"description\": \"Check payment\",\n            \"debit\": 6614.04,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1869\",\n            \"description\": \"Check payment\",\n            \"debit\": 4571,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1660\",\n            \"description\": \"Check payment\",\n            \"debit\": 5814,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1663\",\n            \"description\": \"Check payment\",\n            \"debit\": 5814,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1664\",\n            \"description\": \"Check payment\",\n            \"debit\": 4971.38,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1665\",\n            \"description\": \"Check payment\",\n            \"debit\": 2208.83,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-30\",\n            \"description\": \"Trust Interest Transfer\",\n            \"debit\": 587.4,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        }\n    ]\n}"
+								},
+								{
+									"name": "Upload Bank Satement",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "formdata",
+											"formdata": [
+												{
+													"key": "statement",
+													"type": "file",
+													"src": "/E:/YES IT LABS/Projects/Trust Account Reconciliation/IOLTA-SAMPLE-STATEMENT-EDITED.pdf"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{baseUrl}}/user/bank-statement/upload",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"bank-statement",
+												"upload"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "X-Powered-By",
+											"value": "Express"
+										},
+										{
+											"key": "Access-Control-Allow-Origin",
+											"value": "*"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json",
+											"description": "",
+											"type": "text"
+										},
+										{
+											"key": "Content-Length",
+											"value": "3488"
+										},
+										{
+											"key": "ETag",
+											"value": "W/\"da0-hGDJ1dshW+uUO59ooaBe9eFd8+o\""
+										},
+										{
+											"key": "Date",
+											"value": "Thu, 05 Jun 2025 05:29:00 GMT"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=5"
+										}
+									],
+									"cookie": [
+										{
+											"expires": "Invalid Date",
+											"domain": "",
+											"path": ""
+										}
+									],
+									"body": "{\n    \"bankName\": \"JPMorgan Chase Bank\",\n    \"beginningBalance\": 104310.18,\n    \"endingBalance\": 260618.88,\n    \"interestPaid\": 597.4,\n    \"dailyBalances\": [\n        {\n            \"date\": \"2024-01-16\",\n            \"amount\": 85110.13\n        },\n        {\n            \"date\": \"2024-01-17\",\n            \"amount\": 260110.13\n        },\n        {\n            \"date\": \"2024-01-18\",\n            \"amount\": 253110.13\n        },\n        {\n            \"date\": \"2024-01-23\",\n            \"amount\": 327681.73\n        },\n        {\n            \"date\": \"2024-01-25\",\n            \"amount\": 320224.69\n        },\n        {\n            \"date\": \"2024-01-26\",\n            \"amount\": 306996.61\n        },\n        {\n            \"date\": \"2024-01-29\",\n            \"amount\": 266618.88\n        },\n        {\n            \"date\": \"2024-01-31\",\n            \"amount\": 269618.88\n        }\n    ],\n    \"ownerData\": {\n        \"accountNumber\": \"778901000056341009\",\n        \"accountName\": \"\",\n        \"statementPeriod\": {\n            \"from\": \"2023-12-29\",\n            \"to\": \"2024-01-30\",\n            \"months\": 2\n        }\n    },\n    \"transaction_count\": 24,\n    \"transactions\": [\n        {\n            \"date\": \"2024-01-16\",\n            \"description\": \"Remote Online Deposit 3\",\n            \"debit\": 0,\n            \"credit\": 190000,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-22\",\n            \"description\": \"Remote Online Deposit 3\",\n            \"debit\": 0,\n            \"credit\": 74571.6,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-30\",\n            \"description\": \"Clio Payments Clio Payme St-H5O4J1D8E4P7 CCD ID: 1800948598\",\n            \"debit\": 0,\n            \"credit\": 3000,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-30\",\n            \"description\": \"Interest Payment\",\n            \"debit\": 0,\n            \"credit\": 597.4,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-16\",\n            \"description\": \"1648 A\",\n            \"debit\": 0,\n            \"credit\": 7500,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-15\",\n            \"description\": \"16561 *A\",\n            \"debit\": 0,\n            \"credit\": 7000,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-24\",\n            \"description\": \"16563 A\",\n            \"debit\": 0,\n            \"credit\": 6614.04,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-25\",\n            \"description\": \"1856 A\",\n            \"debit\": 0,\n            \"credit\": 6614.04,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"description\": \"1869 A\",\n            \"debit\": 0,\n            \"credit\": 4571,\n            \"balance\": 0,\n            \"type\": \"credit\"\n        },\n        {\n            \"date\": \"2024-01-15\",\n            \"checkNumber\": \"1846\",\n            \"description\": \"Check payment\",\n            \"debit\": 9200,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-16\",\n            \"checkNumber\": \"1847\",\n            \"description\": \"Check payment\",\n            \"debit\": 7500,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-16\",\n            \"checkNumber\": \"1648\",\n            \"description\": \"Check payment\",\n            \"debit\": 7500,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-15\",\n            \"checkNumber\": \"1849\",\n            \"description\": \"Check payment\",\n            \"debit\": 10000,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-17\",\n            \"checkNumber\": \"16561\",\n            \"description\": \"Check payment\",\n            \"debit\": 7000,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-24\",\n            \"checkNumber\": \"1862\",\n            \"description\": \"Check payment\",\n            \"debit\": 7457.04,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-25\",\n            \"checkNumber\": \"16563\",\n            \"description\": \"Check payment\",\n            \"debit\": 6614.04,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-25\",\n            \"checkNumber\": \"1654\",\n            \"description\": \"Check payment\",\n            \"debit\": 6614.04,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1856\",\n            \"description\": \"Check payment\",\n            \"debit\": 6614.04,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1869\",\n            \"description\": \"Check payment\",\n            \"debit\": 4571,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1660\",\n            \"description\": \"Check payment\",\n            \"debit\": 5814,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1663\",\n            \"description\": \"Check payment\",\n            \"debit\": 5814,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1664\",\n            \"description\": \"Check payment\",\n            \"debit\": 4971.38,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-28\",\n            \"checkNumber\": \"1665\",\n            \"description\": \"Check payment\",\n            \"debit\": 2208.83,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        },\n        {\n            \"date\": \"2024-01-30\",\n            \"description\": \"Trust Interest Transfer\",\n            \"debit\": 587.4,\n            \"credit\": 0,\n            \"balance\": 0,\n            \"type\": \"debit\"\n        }\n    ]\n}"
+								}
+							]
+						},
+						{
+							"name": "Get Bank Statement",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/bank-statement",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"bank-statement"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get last bank statement",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/get-last-bank-statement",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-last-bank-statement"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Client Trust Entry",
+					"item": [
+						{
+							"name": "Upload Document",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "document",
+											"type": "file",
+											"src": "/E:/YES IT LABS/Projects/Trust Account Reconciliation/IOLTA-SAMPLE-STATEMENT.pdf"
+										},
+										{
+											"key": "bank_name",
+											"value": "JPMorgan Chase Bank",
+											"type": "text"
+										},
+										{
+											"key": "bank_info",
+											"value": "",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/client-trust-entry/upload",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"client-trust-entry",
+										"upload"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Fetch Recently Uploaded Documents",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "document",
+											"type": "file",
+											"src": "/E:/YES IT LABS/Projects/Trust Account Reconciliation/IOLTA-SAMPLE-STATEMENT.pdf"
+										},
+										{
+											"key": "bank_name",
+											"value": "JPMorgan Chase Bank",
+											"type": "text"
+										},
+										{
+											"key": "bank_info",
+											"value": "",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/client-trust-entry",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"client-trust-entry"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "My Profile",
+					"item": [
+						{
+							"name": "getProfile",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"userid\": \"48\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/get-profile",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"get-profile"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "updateProfile",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"userid\": 13,\r\n    \"name\": \"Dev User\",\r\n    \"email\": \"sinjan.admin@yopmail.com\",\r\n    \"phone\": \"9804040213\",\r\n    \"full_name\": \"Sinjan Chakraborty\",\r\n    \"bank_name\": \"HDFC BANK\",\r\n    \"account_no\": \"888888888888\",\r\n    \"routing_no\": \"53816634\",\r\n    \"old_password\": \"\",\r\n    \"new_password\": \"\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/update-profile",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"update-profile"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "DeleteAccount",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTAsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzQ0NjExMDI3LCJleHAiOjE3NDQ2MTQ2Mjd9.1fBbqrubJvM82dhXR2xB6nQVdS5wCbdBgkizK_xmifs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "DELETE",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"userid\": 10\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/delete-account",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"delete-account"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Check user permission update",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/check-user-permission-update",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"check-user-permission-update"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Misc",
+					"item": [
+						{
+							"name": "getProtectedUser",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:6060/api/protected",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"protected"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Reconciliation",
+					"item": [
+						{
+							"name": "Generate reconciliation",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"firm_name\": \"Expert Law Firm\",\r\n    \"bank_name\": \"Friendly Bank\",\r\n    \"account_name\": \"Expert Law Firm IOLTA\",\r\n    \"account_number\": \"123456789\",\r\n    \"account_open_date\": \"2025-03-01\",\r\n    \"account_close_date\": \"2025-06-30\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/genrate-reconciliation",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"genrate-reconciliation"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Add/Edit discard reasons",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"firm_name\": \"Expert Law Firm\",\r\n    \"bank_name\": \"JPMorgan Chase Bank\",\r\n    \"account_name\": \"William Jhonson\",\r\n    \"account_number\": \"778901000056341009\",\r\n    \"start_date\": \"2024-01-01\",\r\n    \"end_date\": \"2024-01-31\",\r\n    \"journal_balance_q1\": \"test reason for jb\",\r\n    \"ledger_a_q1\": \"test reason for ledger1\",\r\n    \"ledger_a_q2\": \"test reason for ledger2\",\r\n    \"ledger_b_q1\": \"test reason for ledger3\",\r\n    \"bank_statement_q1\": \"test reason for bankstatement1\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/save-discard-reason",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"save-discard-reason"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get discard reasons",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"firm_name\": \"Expert Law Firm\",\r\n    \"account_name\": \"Expert Law Firm IOLTA\",\r\n    \"account_number\": \"778901000056341009\",\r\n    \"start_date\": \"2024-01-01\",\r\n    \"end_date\": \"2024-01-31\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/get-discard-reason",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-discard-reason"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Save Reconcile Confirmation",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"firm_name\": \"Expert Law Firm\",\r\n    \"bank_name\": \"Bank of America\",\r\n    \"account_name\": \"William Jhonson\",\r\n    \"account_number\": \"778901000056341009\",\r\n    \"start_date\": \"2024-01-01\",\r\n    \"end_date\": \"\",\r\n    \"is_journal_balance_q1_reconciled\": true,\r\n    \"is_ledger_a_q1_reconciled\": true,\r\n    \"is_ledger_a_q2_reconciled\": true,\r\n    \"is_ledger_b_q1_reconciled\": true,\r\n    \"is_bank_statement_q1_reconciled\": true\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/save-reconcile-confirmation",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"save-reconcile-confirmation"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Lien Management",
+					"item": [
+						{
+							"name": "Get matter by client",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/get-matter-by-client/1",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-matter-by-client",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Add LienNote",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"notes\": \"A lien is a legal claim or right against a property, often used as collateral to secure a debt. Essentially, it gives a creditor the right to seize and potentially sell the property if the borrower defaults on their loan or other obligation. Liens can be voluntary, like a mortgage, or involuntary, such as those arising from a judgment. They are a common tool in finance and ensure creditors have a way to recover their funds if a borrower fails to repay.\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/add-lien-notes/1",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"add-lien-notes",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Lien",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"ledger_client_id\": 2,\r\n    \"matter\": \"Loan Settlement\",\r\n    \"lien_holder\": \"Test Bank\",\r\n    \"case_summary\": \"Loan\",\r\n    \"amount\": 1000,\r\n    \"amount_paid\": 1000,\r\n    \"opened_on\": \"2024-03-24\",\r\n    \"closed_on\": \"\",\r\n    \"description\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\",\r\n    \"case_date\": \"2024-04-01\",\r\n    \"transaction_method\": \"Check\",\r\n    \"cheque_number\": \"654321\",\r\n    \"date\": \"2024-01-30\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/update-lien/1",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"update-lien",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Resolve Status",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"resolve_status\": true\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/update-lien-status/1",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"update-lien-status",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Report",
+					"item": [
+						{
+							"name": "Test Generating reports",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/test-report",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"test-report"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Report modules",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/get-report-modules",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-report-modules"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Reports",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"key\": \"JOURNAL\",\r\n    \"ledger_client_id\": null\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/get-reports",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-reports"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "New Lien management",
+					"item": [
+						{
+							"name": "Add Lien",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"ledger_client_id\": 2,\r\n    \"matter\": \"Insurance settlement\",\r\n    \"description\": \"\",\r\n    \"amount\": 10000,\r\n    \"opened_on\": \"2025-02-18\",\r\n    \"case_date\": \"2025-02-18\",\r\n    \"notes\": \"\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/add-lien",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"add-lien"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Lien List",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/get-lien",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-lien"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Add lien transaction",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"lien_id\": 1,\r\n    \"ledger_client_id\": 2,\r\n    \"date\": \"2025-04-20\",\r\n    \"payee\": \"test\",\r\n    \"transaction_method\": \"Electronic Transfer\",\r\n    \"transaction_type\": \"disbursement\",\r\n    \"transaction_number\": \"35623\",\r\n    \"purpose\": \"Paid to client\",\r\n    \"amount\": 4500,\r\n    \"notes\": \"\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/add-lien-transaction",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"add-lien-transaction"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Lien Transactions",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/get-lien-transaction/1",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-lien-transaction",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Subscriptions",
+					"item": [
+						{
+							"name": "Get Subscriptions list - unauthorized",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/get-subscriptions",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"get-subscriptions"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Initializing Subscription",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"user_id\": 54,\r\n    \"plan_id\": 2\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{stage}}/user/init-subscription-payment",
+									"host": [
+										"{{stage}}"
+									],
+									"path": [
+										"user",
+										"init-subscription-payment"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "user subscription",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{stage}}/user/check-user-subscription",
+									"host": [
+										"{{stage}}"
+									],
+									"path": [
+										"user",
+										"check-user-subscription"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Webhook",
+					"item": [
+						{
+							"name": "Stripe Webhook",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "POST",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/user/stripe/webhook",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"stripe",
+										"webhook"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Notification",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{stage}}/user/get-notification",
+							"host": [
+								"{{stage}}"
+							],
+							"path": [
+								"user",
+								"get-notification"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Admin",
+			"item": [
+				{
+					"name": "Manage Users",
+					"item": [
+						{
+							"name": "addUserManagement",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\": \"Satya\",\r\n    \"email\": \"test1234@yopmail.com\",\r\n    \"designation\": \"test\",\r\n    \"password\": \"123456\",\r\n    \"role_id\": 3\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin/add-usermanagement",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"add-usermanagement"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "getUserManagement",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:6060/api/admin/get-usermanagement",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"get-usermanagement"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "deleteUserManagement",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOjE1LCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NDU1NjQ3OTEsImV4cCI6MTc0NTU3MTk5MX0.i1XH5YEilSz7G3OwD4u9nyFqTycoPgMzm5pLWgvb-1A",
+											"type": "string"
+										}
+									]
+								},
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:6060/api/admin/delete-usermanagement/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"delete-usermanagement",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "2"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "updateUserManagement",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"name\": \"Jone\",\r\n  \"email\": \"alice.johnson50@example.com\",\r\n  \"phone\": \"9876543210\",\r\n  \"assign_role\": \"admin\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/update-usermanagement/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"update-usermanagement",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "24"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "changeAccess",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"id\": 21,\r\n  \"access\": \"granted\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/change/access",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"change",
+										"access"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Clients Trust Accounts",
+					"item": [
+						{
+							"name": "addClientTrustAccount",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{TOKEN_ADMIN}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"firm_name\": \"hello\",\r\n  \"bank_name\": \"Chase Bank\",\r\n  \"account_name\": \"Client Trust 99\",\r\n  \"account_number\": \"9999999999\",\r\n  \"month\": 4,\r\n  \"year\": 2025,\r\n  \"account_open_date\": \"2025-05-19\",\r\n  \"account_close_date\": \"\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{stage}}/admin/add-client-account",
+									"host": [
+										"{{stage}}"
+									],
+									"path": [
+										"admin",
+										"add-client-account"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "updateClientTrustAccount",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"firm_name\": \"Smith & Amit & Associates\",\r\n  \"bank_name\": \"Chase Bank\",\r\n  \"account_name\": \"Client Trust A\",\r\n  \"account_number\": \"9876543210\",\r\n  \"month\": 4,\r\n  \"year\": 2025,\r\n  \"account_open_date\": \"2025-01-01\",\r\n  \"account_close_date\": \"2025-12-31\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/update-client-account/:clientId",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"update-client-account",
+										":clientId"
+									],
+									"variable": [
+										{
+											"key": "clientId",
+											"value": "33"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "getAllClientTrustAccounts",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{TOKEN_ADMIN}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin/get-client-accounts",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"get-client-accounts"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "deleteClientTrustAccount",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:6060/api/admin/delete-client-account/:clientId",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"delete-client-account",
+										":clientId"
+									],
+									"variable": [
+										{
+											"key": "clientId",
+											"value": "32"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Journal Entry",
+					"item": [
+						{
+							"name": "getJournalEntry",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"bank_name\":\"Chase Bank\", \r\n    \"account_number\":\"9876543210\",\r\n    \"account_name\":\"Client Trust A\"\r\n}\r\n\r\n\r\n\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/get-journal-entries",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"get-journal-entries"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "addJournalEntry",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"client_id\":\"31\",\r\n    \"date\": \"2025-05-03\",\r\n    \"payee_name\": \"James Anderson\",\r\n    \"transaction_method\": \"Bank Transfer Money\",\r\n    \"cheque_number\": \"12258666\",\r\n    \"purpose\": \"New Client Deposit\",\r\n    \"account_number\": \"987654321000000\",\r\n    \"amount\": 5000.00,\r\n    \"notes\": \"Initial retainer for case\",\r\n    \"reconciled_to_ledger\": true,\r\n    \"reconciled_to_bank_statement\": true,\r\n    \"transaction_type\":\"cheque\",\r\n    \"client_name\":\"Client Name A\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/add-journal-entry",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"add-journal-entry"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "updateJournalEntry",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"date\": \"2025-04-25\",\r\n    \"payee_name\": \"Mik Wilson\",\r\n    \"transaction_method\": \"Cheque\",\r\n    \"cheque_number\": \"5899955\",\r\n    \"purpose\": \"Office Rent and house\",\r\n    \"account_number\": \"987654321000000\",\r\n    \"deposit_amount\": 2566.00,\r\n    \"disbursement_amount\": 21000.00,\r\n    \"running_balance\": 6558.00,\r\n    \"notes\": \"Payment for June rent\",\r\n    \"reconciled_to_ledger\": false,\r\n    \"reconciled_to_bank_statement\": true,\r\n    \"bank_name\": \"ABC Bank\",\r\n    \"account_name\": \"Main Trust Account\",\r\n    \"firm_name\": \"Law Firm LLP\",\r\n    \"ledgers_detail\": \"Rent Ledger\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/update-journal-entry/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"update-journal-entry",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "3"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "deleteJournalEntry",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:6060/api/admin/delete-journal-entry/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"delete-journal-entry",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "7"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "gettingAllJournalEntry",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:6060/api/admin/get-all-journal-entries",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"get-all-journal-entries"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "updateReconciledToLedgers",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"reconciled_to_ledger\":true\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/journal-update_reconciled_to_ledgers/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"journal-update_reconciled_to_ledgers",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "updateReconciledToBank",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"reconciled_to_bank_statement\":false\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/update-reconciled_to_bank/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"update-reconciled_to_bank",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "2"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "addNotesToJournal",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"notes\":\"ABC Added\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/trust-journal-add_notes/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"trust-journal-add_notes",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "get All firms",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"notes\":\"ABC Added\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/get-firms",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"get-firms"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "get All Journal Bank",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"notes\":\"ABC Added\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/get-firms",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"get-firms"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "ClientLedger",
+					"item": [
+						{
+							"name": "getAllClientLedgers",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:6060/api/admin/get-all-client-ledgers",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"get-all-client-ledgers"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "getClientLedgers",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    // \"purpose\": \"Office Rent and house\",\r\n    \"firm_name\": \"Rufus Law Firm\",\r\n    \"client_name\": \"31\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/get-client-ledger",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"get-client-ledger"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "addClientLedger",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"date\": \"2025-04-29\",\r\n    \"payee_name\": \"kev jone\",\r\n    \"transaction_method\": \"Cash\",\r\n    \"cheque_number\": \"6648555\",\r\n    \"purpose\": \"Consultant Fees\",\r\n    \"account_number\": \"8963322151200\",\r\n    \"deposit_amount\": 9663344.05,\r\n    \"disbursement_amount\": 8999654.00,\r\n    \"running_balance\": 5694455.00,\r\n    \"notes\": \"Consultancy payment for April\",\r\n    \"reconciled_to_ledger\": true,\r\n    \"reconciled_to_bank_statement\": false,\r\n    \"bank_name\": \"PQR Bank\",\r\n    \"account_name\": \"Main Trust Account\",\r\n    \"firm_name\": \"Law Firm LLP\",\r\n    \"ledgers_detail\": \"Consultant Ledger\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/add-client-ledger",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"add-client-ledger"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "updateClientLedger",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"date\": \"2025-04-24T18:30:00\",\r\n    \"payee_name\": \"John labior\",\r\n    \"transaction_method\": \"Cash\",\r\n    \"cheque_number\": \"123456\",\r\n    \"purpose\": \"Office Rent\",\r\n    \"deposit_amount\": \"1000.00\",\r\n    \"disbursement_amount\": \"10.00\",\r\n    \"running_balance\": \"1000.00\",\r\n    \"notes\": \"Payment for June rent\",\r\n    \"reconciled_to_ledger\": 0,\r\n    \"reconciled_to_bank_statement\": 1,\r\n    \"bank_name\": \"DEF Bank\",\r\n    \"account_number\": \"987654321000000\",\r\n    \"account_name\": \"Main Trust Account\",\r\n    \"firm_name\": \"Law Firm LLP\",\r\n    \"ledgers_detail\": \"Rent Ledger\",\r\n    \"created_at\": \"2025-04-28T09:02:52.000Z\",\r\n    \"updated_at\": \"2025-04-28T09:02:52.000Z\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/upate-client-ledger/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"upate-client-ledger",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "11"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "deleteClientLedger",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:6060/api/admin/delete-client-ledger/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"delete-client-ledger",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "9"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Manage Attorneys",
+					"item": [
+						{
+							"name": "addAttorneys",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{   \r\n    \"attorney_name\": \"Admin2\",\r\n    \"email\": \"admin2@gmail.com\",\r\n    \"phone\": 45489666\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/add-attorney",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"add-attorney"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "getAllAttorney",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{   \r\n    \"attorney_name\": \"SuperAdmin\",\r\n    \"email\": \"superadmin@gmail.com\",\r\n    \"phone\": 45489666\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/get-all-attorneys",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"get-all-attorneys"
+									],
+									"query": [
+										{
+											"key": "http://localhost:6060/api/get-all-attorneys",
+											"value": null,
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "updateAttorney",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{   \r\n    \"attorney_name\": \"Rahul\",\r\n    \"email\": \"rahul@gmail.com\",\r\n    \"phone\": 45489666\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:6060/api/admin/update-attorney/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"update-attorney",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "deleteAttorney",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:6060/api/admin/delete-attorney/:id",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "6060",
+									"path": [
+										"api",
+										"admin",
+										"delete-attorney",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "3"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Role and menu access",
+					"item": [
+						{
+							"name": "Create Role",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\": \"test2\",\r\n    \"description\": \"test2\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin/add-role",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"add-role"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Roles",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{TOKEN_ADMIN}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/admin/get-roles",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"get-roles"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update role",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\": \"Super Admin\",\r\n    \"description\": \"Lorem Ipsum\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin/update-role/1",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"update-role",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete Role",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/admin/delete-role/1",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"delete-role",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Menu",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/admin/get-menu",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"get-menu"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Modules",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/admin/get-modules",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"get-modules"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get menu list with permission by module",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"menu_module\": \"BANK_STATEMENT\",\r\n    \"role_id\": 3\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin/get-menu-by-module",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"get-menu-by-module"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Role menu permission",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"role_id\": 16,\r\n    \"permissions\": [\r\n        {\r\n            \"menu_id\": 1,\r\n            \"has_read_permission\": 1,\r\n            \"has_add_permission\": 1,\r\n            \"has_edit_permission\": 0,\r\n            \"has_delete_permission\": 0\r\n        },\r\n        {\r\n            \"menu_id\": 2,\r\n            \"has_read_permission\": 0,\r\n            \"has_add_permission\": 0,\r\n            \"has_edit_permission\": 0,\r\n            \"has_delete_permission\": 0\r\n        },\r\n        {\r\n            \"menu_id\": 3,\r\n            \"has_read_permission\": 0,\r\n            \"has_add_permission\": 0,\r\n            \"has_edit_permission\": 0,\r\n            \"has_delete_permission\": 1\r\n        },\r\n        {\r\n            \"menu_id\": 4,\r\n            \"has_read_permission\": 0,\r\n            \"has_add_permission\": 0,\r\n            \"has_edit_permission\": 0,\r\n            \"has_delete_permission\": 0\r\n        },\r\n        {\r\n            \"menu_id\": 5,\r\n            \"has_read_permission\": 0,\r\n            \"has_add_permission\": 0,\r\n            \"has_edit_permission\": 0,\r\n            \"has_delete_permission\": 0\r\n        },\r\n        {\r\n            \"menu_id\": 6,\r\n            \"has_read_permission\": 1,\r\n            \"has_add_permission\": 0,\r\n            \"has_edit_permission\": 0,\r\n            \"has_delete_permission\": 0\r\n        },\r\n        {\r\n            \"menu_id\": 10,\r\n            \"has_read_permission\": 0,\r\n            \"has_add_permission\": 0,\r\n            \"has_edit_permission\": 0,\r\n            \"has_delete_permission\": 0\r\n        }\r\n    ]\r\n}\r\n\r\n\r\n// {\r\n//     \"role_id\": 12,\r\n//     \"permissions\": [\r\n//         {\r\n//             \"menu_id\": 3,\r\n//             \"has_read_permission\": 1,\r\n//             \"has_add_permission\": 1,\r\n//             \"has_edit_permission\": 0,\r\n//             \"has_delete_permission\": 0\r\n//         },\r\n//         {\r\n//             \"menu_id\": 9,\r\n//             \"has_read_permission\": 1,\r\n//             \"has_add_permission\": 1,\r\n//             \"has_edit_permission\": 1,\r\n//             \"has_delete_permission\": 0\r\n//         }\r\n//     ]\r\n// }",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin/role-menu-permission",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"role-menu-permission"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get user wise permissions",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/admin/get-user-permissions",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"get-user-permissions"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get selected module by role",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/admin/get-module-by-role/16",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"get-module-by-role",
+										"16"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get role by id",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/admin/role/1",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin",
+										"role",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Auth",
+					"item": [
+						{
+							"name": "adminLogin",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"devadmin.sinjan@yopmail.com\",\r\n    \"password\": \"123456\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/login",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"login"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "superAdminLogin",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"test_super_admin@gmail.com\",\r\n    \"password\": \"test@123\"\r\n    \r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://trustaccount.yilstaging.com/backend/api/login",
+							"protocol": "https",
+							"host": [
+								"trustaccount",
+								"yilstaging",
+								"com"
+							],
+							"path": [
+								"backend",
+								"api",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "SuperAdmin",
+			"item": [
+				{
+					"name": "addFirm",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"yesitlabs.satyaprakashroy@gmail.com\",\r\n  \"phone\": \"1234567890\",\r\n  \"subscription_type\": \"Basic\",\r\n  \"name\": \"Example Firm\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:6060/api/superadmin/add-firm",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "6060",
+							"path": [
+								"api",
+								"superadmin",
+								"add-firm"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateFirm",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"id\": \"20\",\r\n  \"email\": \"updatedadmin@example.com\",\r\n  \"phone\": \"0987654321\",\r\n  \"subscription_type\": \"Primume\",\r\n  \"name\": \"Updated Firm Name\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:6060/api/superadmin/update-firm",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "6060",
+							"path": [
+								"api",
+								"superadmin",
+								"update-firm"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAllFirm",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{TOKEN_SUPERADMIN}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/superadmin/get-allfirm",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"superadmin",
+								"get-allfirm"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteFirm",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOjEwLCJyb2xlIjoidXNlciIsImlhdCI6MTc0NDg4OTgwNywiZXhwIjoxNzQ0ODk3MDA3fQ.LJK9-uWRqAs0gb9LocD6LK0ymcALQ_TIoZ7IQcZsL-Y",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:6060/api/superadmin/delete-firm/:id",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "6060",
+							"path": [
+								"api",
+								"superadmin",
+								"delete-firm",
+								":id"
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateAccess",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOjEwLCJyb2xlIjoidXNlciIsImlhdCI6MTc0NDg3ODc3MSwiZXhwIjoxNzQ0ODg1OTcxfQ._dcfY0zoKwe6XO-G8oY0J68vIaWViIVoPf2efNSLed8",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"id\": \"2\",\r\n  \"access_status\": \"denied\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:6060/api/superadmin/update-access-status",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "6060",
+							"path": [
+								"api",
+								"superadmin",
+								"update-access-status"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateSuspendStatus",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOjEwLCJyb2xlIjoidXNlciIsImlhdCI6MTc0NDg3ODc3MSwiZXhwIjoxNzQ0ODg1OTcxfQ._dcfY0zoKwe6XO-G8oY0J68vIaWViIVoPf2efNSLed8",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"id\": \"2\",\r\n  \"suspend_status\": \"inactive\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:6060/api/superadmin/update-suspend-status",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "6060",
+							"path": [
+								"api",
+								"superadmin",
+								"update-suspend-status"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getNotifications",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOjEwLCJyb2xlIjoidXNlciIsImlhdCI6MTc0NDg4OTgwNywiZXhwIjoxNzQ0ODk3MDA3fQ.LJK9-uWRqAs0gb9LocD6LK0ymcALQ_TIoZ7IQcZsL-Y",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:6060/api/superadmin/get-notifications",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "6060",
+							"path": [
+								"api",
+								"superadmin",
+								"get-notifications"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "markAsReadNotification",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOjEwLCJyb2xlIjoidXNlciIsImlhdCI6MTc0NDg4OTgwNywiZXhwIjoxNzQ0ODk3MDA3fQ.LJK9-uWRqAs0gb9LocD6LK0ymcALQ_TIoZ7IQcZsL-Y",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"notification_id\": 3\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:6060/api/superadmin/mark-as-read",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "6060",
+							"path": [
+								"api",
+								"superadmin",
+								"mark-as-read"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "AWPL Send mail api",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "to",
+							"value": "sinjan.admin@yopmail.com",
+							"type": "text"
+						},
+						{
+							"key": "subject",
+							"value": "test mail",
+							"type": "text"
+						},
+						{
+							"key": "message",
+							"value": "<p>trust test mail</p>",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://awplconnectadmin.tgastaging.com/api/send-trust-email",
+					"protocol": "http",
+					"host": [
+						"awplconnectadmin",
+						"tgastaging",
+						"com"
+					],
+					"path": [
+						"api",
+						"send-trust-email"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "{{TOKEN_USER}}",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:6060/api",
+			"type": "string"
+		},
+		{
+			"key": "TOKEN_USER",
+			"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOjUzLCJyb2xlIjoiQWRtaW4iLCJjcmVhdGVkX2J5Ijo1MywiaWF0IjoxNzUzMzU4Nzk5LCJleHAiOjE3NTM0MDE5OTl9.GkSjQIr1Y7XceMExZY3eD92PiqEGZinG6O13ruSgPeU",
+			"type": "string"
+		},
+		{
+			"key": "stage",
+			"value": "https://trustaccount.yilstaging.com/backend/api",
+			"type": "string"
+		},
+		{
+			"key": "TOKEN_SUPERADMIN",
+			"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOjMsInJvbGUiOiJTdXBlciBBZG1pbiIsImNyZWF0ZWRfYnkiOjUzLCJpYXQiOjE3NTMzNTU5NjIsImV4cCI6MTc1MzM5OTE2Mn0.if1s74MC1vxjyTIl3g9eOilX2KmxUpUPjSCWUDeX_D0",
+			"type": "string"
+		},
+		{
+			"key": "TOKEN_ADMIN",
+			"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOjUzLCJyb2xlIjoiQWRtaW4iLCJjcmVhdGVkX2J5Ijo1MywiaWF0IjoxNzUzMzU4Nzk5LCJleHAiOjE3NTM0MDE5OTl9.GkSjQIr1Y7XceMExZY3eD92PiqEGZinG6O13ruSgPeU",
+			"type": "string"
+		}
+	]
+}
